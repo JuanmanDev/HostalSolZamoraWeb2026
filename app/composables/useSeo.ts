@@ -9,7 +9,7 @@
  *     // Without the brand: nuxt-seo-utils appends " | Hostal Sol Zamora".
  *     title:       computed(() => t('pages.faq.title')),
  *     description: computed(() => t('pages.faq.description')),
- *     image:       '/images/hero/hero-1.jpg',  // optional, falls back to default OG
+ *     image:       '/images/og-x.jpg',         // optional 1200x630, falls back to default OG
  *     type:        'website',                  // or 'article'
  *   })
  *

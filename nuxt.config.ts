@@ -145,6 +145,8 @@ export default defineNuxtConfig({
   // ── OG Image ───────────────────────────────────────────────────────────────
   ogImage: {
     enabled: true,
+    // Matches the 1200x630 layout of OgImage/HostalSol (the module defaults to 600)
+    defaults: { width: 1200, height: 630 },
   },
 
   // Public runtime config — overridable with NUXT_PUBLIC_SITE_URL env var
@@ -264,9 +266,9 @@ export default defineNuxtConfig({
     '/aviso-legal':               { redirect: { to: '/terminos-y-condiciones', statusCode: 301 } },
     '/ifeza':                     { redirect: { to: '/parking',                statusCode: 301 } },
 
-    // Disable OG Image generation for non-Spanish locales to speed up build
-    // (They will fall back to the defaultOgImage defined in runtimeConfig)
-    '/en/**': { ogImage: false },
+    // Generated OG images only for Spanish and the main English pages, to keep
+    // the build fast. Everything else falls back to runtimeConfig defaultOgImage.
+    '/en/faq/**': { ogImage: false },
     '/pt/**': { ogImage: false },
     '/fr/**': { ogImage: false },
     '/de/**': { ogImage: false },
@@ -317,7 +319,9 @@ export default defineNuxtConfig({
     prerender: {
       crawlLinks: true,
       // FAQ detail pages are linked from /faq, but list them so none depend on the crawler
-      routes: faqRoutes,
+      // Not in dev: Nuxt turns each route into a client route rule, and ~2,350 of them
+      // overflow the browser stack ("Maximum call stack size exceeded"), so nothing hydrates.
+      routes: process.env.NODE_ENV === 'development' ? [] : faqRoutes,
       failOnError: false,
       ignoreErrors: true,
       // Aumentado a 4. Renderizará 4 páginas a la vez. 

@@ -81,12 +81,13 @@ useSeo({
   title:       computed(() => t('pages.sobreNosotros.title')),
   description: computed(() => t('pages.sobreNosotros.description')),
   type:        'article',
-  image:       '/images/about.webp',
 })
 
 defineOgImage('HostalSol', {
   title:    t('ogImage.sobreNosotros.title'),
   subtitle: t('pages.sobreNosotros.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 // Breadcrumb so Google can render an "About" structured trail.

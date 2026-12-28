@@ -16,12 +16,13 @@ useSeo({
   title:       computed(() => t('pages.semanaSanta.title')),
   description: computed(() => t('pages.semanaSanta.description')),
   type:        'article',
-  image:       '/images/hero/hero-1.jpg',
 })
 
 defineOgImage('HostalSol', {
   title:    t('pages.semanaSanta.heading'),
   subtitle: t('common.priceFrom'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const cfg     = useRuntimeConfig()

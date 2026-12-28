@@ -3,6 +3,7 @@
     <NuxtLayout>
       <NuxtPage />
     </NuxtLayout>
+    <LazyAgentTools v-if="hasModelContext" />
   </div>
 </template>
 
@@ -12,6 +13,10 @@ const config     = useRuntimeConfig()
 
 const RTL_LOCALES = ['ar', 'he', 'fa']
 const isRtl = computed(() => RTL_LOCALES.includes(locale.value))
+
+// WebMCP tools: the chunk is only fetched by browsers that support the API
+const hasModelContext = ref(false)
+onMounted(() => { hasModelContext.value = !!getModelContext() })
 
 const i18nHead = useLocaleHead()
 

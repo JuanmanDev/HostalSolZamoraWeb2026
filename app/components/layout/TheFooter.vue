@@ -61,6 +61,7 @@
           <template v-if="hasGuides">
             <NuxtLink :to="localePath('semana-santa-zamora')">{{ t('nav.semanaSanta') }}</NuxtLink>
             <NuxtLink :to="localePath('peregrinos-via-de-la-plata-zamora')">{{ t('nav.peregrinos') }}</NuxtLink>
+            <NuxtLink :to="localePath('seguridad')">{{ t('nav.seguridad') }}</NuxtLink>
           </template>
           <NuxtLink :to="localePath('terminos-y-condiciones')">{{ t('footer.terms') }}</NuxtLink>
           <NuxtLink :to="localePath('politica-de-cookies-ue')">{{ t('footer.cookies') }}</NuxtLink>

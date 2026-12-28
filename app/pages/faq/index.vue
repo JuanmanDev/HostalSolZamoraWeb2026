@@ -126,6 +126,8 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    t('ogImage.faq.title'),
   subtitle: t('pages.faq.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const allItems = computed(() =>

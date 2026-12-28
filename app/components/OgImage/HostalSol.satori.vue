@@ -58,7 +58,7 @@
               text-transform: uppercase;
             "
           >
-            {{ t('ogImage.location') }}
+            {{ location }}
           </div>
         </div>
       </div>
@@ -107,8 +107,7 @@
             font-weight: 600;
           "
         >
-          <div style="color: #c9a84c;">★</div>
-          <div>7.7 · Centro Histórico</div>
+          <div>7.7 · {{ area }}</div>
         </div>
       </div>
     </div>
@@ -116,15 +115,19 @@
 </template>
 
 <script setup lang="ts">
-const { t } = useI18n()
+// useI18n() always answers in Spanish here, so pages pass every translated text
 withDefaults(
   defineProps<{
     title?: string
     subtitle?: string
+    location?: string
+    area?: string
   }>(),
   {
     title:    'Hostal Sol Zamora',
     subtitle: 'Tu hogar en Zamora',
+    location: 'ZAMORA, ESPAÑA',
+    area:     'Centro histórico',
   },
 )
 </script>

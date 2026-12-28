@@ -41,6 +41,9 @@
               {{ t('pages.checkin.ctaTitle') }}
             </h2>
             <p class="ci-cta__desc">{{ t('pages.checkin.ctaDesc') }}</p>
+            <NuxtLink v-if="hasSecurity" :to="localePath('seguridad')" class="ci-cta__safety">
+              {{ t('pages.seguridad.heading') }} →
+            </NuxtLink>
           </div>
           <a href="https://guest.chekin.com/NpW1pWVoQ3CWVMB1augWwA-housing" target="_blank" class="ci-cta__btn">
             <LucideIcon name="calendar-check" :size="16" color="var(--green)" />
@@ -162,7 +165,7 @@
 
 <script setup lang="ts">
 import type { CheckinStep } from '~/types'
-const { t, tm, rt } = useI18n()
+const { t, tm, rt, locale } = useI18n()
 
 useSeo({
   title:       computed(() => t('pages.checkin.title')),
@@ -173,11 +176,15 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    t('ogImage.checkin.title'),
   subtitle: t('pages.checkin.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const cfg      = useRuntimeConfig()
 const siteUrl  = (cfg.public.siteUrl as string).replace(/\/$/, '')
 const localePath = useLocalePath()
+// The security page only exists in Spanish and English (defineI18nRoute)
+const hasSecurity = computed(() => ['es', 'en'].includes(locale.value))
 
 // HowTo rich results were retired by Google in 2023 — breadcrumb only.
 useJsonLd([
@@ -384,6 +391,7 @@ const navApps = [
 .ci-cta__title { font-size: clamp(1.2rem, 2vw, 1.7rem); font-weight: 700; color: var(--dark); margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
 .ci-cta__desc  { color: var(--dark-muted); font-size: 15px; margin: 0; }
 .ci-cta__text  { flex: 1; }
+.ci-cta__safety { color: var(--green); display: inline-block; font-size: 14px; font-weight: 600; padding: 8px 0; }
 .ci-cta__btn {
   display: inline-flex;
   align-items: center;

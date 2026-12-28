@@ -6,7 +6,7 @@ export default defineNuxtPlugin(() => {
     // 1. Global click tracking
     document.addEventListener('click', (event) => {
       const target = event.target as HTMLElement
-      const element = target.closest('button, a, [role="button"], img')
+      const element = target.closest<HTMLElement>('button, a, [role="button"], summary, img')
       if (element) {
         // Skip tracking for elements that already have data-umami-event
         // as the module might track them automatically
@@ -23,7 +23,29 @@ export default defineNuxtPlugin(() => {
         const id = element.id
         const href = (element as HTMLAnchorElement).href || (element as HTMLImageElement).src
         
+        // Elements that name their own event: data-track="event", data-track-label="stable id"
+        const customEvent = element.getAttribute('data-track')
+        if (customEvent) {
+          const details = element.tagName === 'SUMMARY' ? element.closest('details') : null
+          umami.track(customEvent, {
+            label: element.getAttribute('data-track-label') || label,
+            // The click arrives before the browser toggles <details>
+            action: details ? (details.open ? 'close' : 'open') : undefined,
+            path: window.location.pathname
+          })
+          return
+        }
+
         if (href) {
+          if (/\/seguridad\/?$/.test((element as HTMLAnchorElement).pathname || '')) {
+            const area = element.closest('[data-umami-section], section[id], footer, nav')
+            umami.track('security-link-click', {
+              source: area?.getAttribute('data-umami-section') || area?.id || area?.tagName.toLowerCase() || 'page',
+              label,
+              path: window.location.pathname
+            })
+            return
+          }
           if (href.startsWith('tel:')) {
             umami.track('contact-phone-click', {
               phone: href.replace('tel:', ''),
@@ -34,7 +56,8 @@ export default defineNuxtPlugin(() => {
           }
           if (href.startsWith('mailto:')) {
             umami.track('contact-email-click', {
-              email: href.replace('mailto:', ''),
+              // Address only: links may carry a prefilled subject and body
+              email: href.replace('mailto:', '').split('?')[0],
               label,
               path: window.location.pathname
             })

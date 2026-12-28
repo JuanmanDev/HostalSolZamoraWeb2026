@@ -127,6 +127,8 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    'Términos y Condiciones',
   subtitle: 'Hostal Sol Zamora',
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 </script>
 

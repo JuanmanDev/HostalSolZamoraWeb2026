@@ -48,12 +48,13 @@ useSeo({
   title:       computed(() => t('pages.galeria.title')),
   description: computed(() => t('pages.galeria.description')),
   type:        'website',
-  image:       '/images/about.webp',
 })
 
 defineOgImage('HostalSol', {
   title:    t('ogImage.galeria.title'),
   subtitle: t('pages.galeria.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const cfg     = useRuntimeConfig()

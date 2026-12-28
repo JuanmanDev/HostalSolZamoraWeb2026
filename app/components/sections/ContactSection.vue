@@ -103,6 +103,9 @@ const infoItems = computed(() => [
 
 <style scoped>
 .contact { background: var(--dark); }
+/* Let the columns shrink below their content on 320px phones */
+.contact .container > div { min-width: 0; }
+
 
 .contact__logo {
   height: 7rem;
@@ -219,4 +222,5 @@ const infoItems = computed(() => [
   height: 220px;
 }
 .contact__map-frame { width: 100%; height: 100%; border: none; display: block; }
+@media (max-width: 360px) { .contact__time-both { flex-wrap: wrap; } }
 </style>

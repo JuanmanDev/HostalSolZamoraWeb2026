@@ -66,6 +66,11 @@ jobs:
           # Aumentamos la memoria de Node. Los runners de Ubuntu en GitHub tienen 7GB de RAM.
           NODE_OPTIONS: --max-old-space-size=6144
 
+      # Stops here if pages, translations or OG images are missing, so a
+      # broken site never reaches the Docker image.
+      - name: Check the generated site
+        run: node scripts/check-output.mjs
+
       - name: Upload Static Files Artifact
         uses: actions/upload-artifact@v4
         with:

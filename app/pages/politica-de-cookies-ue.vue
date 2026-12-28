@@ -89,6 +89,8 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    'Política de Cookies',
   subtitle: 'Hostal Sol Zamora',
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 </script>
 

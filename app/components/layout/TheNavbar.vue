@@ -293,7 +293,16 @@ onMounted(() => {
 
 @media (max-width: 850px) {
   .navbar__desktop  { display: none; }
-  .navbar__mobile   { display: flex; }
+  .navbar__mobile   { display: flex; flex-shrink: 0; }
+  /* The logo gives way first: otherwise the menu button is pushed off screen */
+  .navbar__logo-btn { flex-shrink: 1; min-width: 0; }
+}
+
+/* 320px phones: logo, booking, search and menu buttons did not fit in one row */
+@media (max-width: 360px) {
+  .navbar           { padding: 0 12px; }
+  .navbar__inner    { gap: 6px; }
+  .navbar__mobile   { gap: 6px; }
 }
 
 @media (min-width: 850px) {

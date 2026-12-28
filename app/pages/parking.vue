@@ -119,6 +119,8 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    t('ogImage.parking.title'),
   subtitle: t('pages.parking.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const cfg     = useRuntimeConfig()

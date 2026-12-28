@@ -137,12 +137,13 @@ useSeo({
   title:       computed(() => t('pages.reserva.title')),
   description: computed(() => t('pages.reserva.description')),
   type:        'website',
-  image:       '/images/hero/hero-1.jpg',
 })
 
 defineOgImage('HostalSol', {
   title:    t('ogImage.reserva.title'),
   subtitle: t('pages.reserva.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 const cfg     = useRuntimeConfig()

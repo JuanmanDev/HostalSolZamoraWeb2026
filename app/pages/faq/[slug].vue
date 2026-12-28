@@ -180,6 +180,8 @@ useSeo({
 defineOgImage('HostalSol', {
   title:    currentItem.value?.q || t('ogImage.faq.title'),
   subtitle: currentItem.value ? excerpt(currentItem.value.a, 100) : t('pages.faq.description'),
+  location: t('ogImage.location'),
+  area:     t('about.chips.location'),
 })
 
 // Same structured Q&A as /faq, scoped to this question, attached to the

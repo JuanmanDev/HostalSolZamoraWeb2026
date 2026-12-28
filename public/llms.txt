@@ -57,6 +57,7 @@ Datos verificados en las preguntas frecuentes del sitio (https://hostalsolzamora
 - [Sobre nosotros](https://hostalsolzamora.com/sobre-nosotros)
 - [Semana Santa en Zamora](https://hostalsolzamora.com/semana-santa-zamora)
 - [Peregrinos de la Vía de la Plata](https://hostalsolzamora.com/peregrinos-via-de-la-plata-zamora)
+- [Seguridad: cómo reconocer un mensaje nuestro](https://hostalsolzamora.com/seguridad)
 
 ## English
 
@@ -70,6 +71,7 @@ Datos verificados en las preguntas frecuentes del sitio (https://hostalsolzamora
 - [About us](https://hostalsolzamora.com/en/sobre-nosotros)
 - [Holy Week in Zamora](https://hostalsolzamora.com/en/semana-santa-zamora)
 - [Vía de la Plata pilgrims](https://hostalsolzamora.com/en/peregrinos-via-de-la-plata-zamora)
+- [Security: how to recognise our messages](https://hostalsolzamora.com/en/seguridad)
 
 ## Sitemap
 

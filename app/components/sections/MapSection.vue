@@ -21,18 +21,20 @@
       </div>
     </div>
 
-    <!-- Full-width map: click-to-load facade (Google Maps iframe ≈ 400 KB / 14 requests) -->
-    <div class="map-section__embed-wrap">
+    <!-- Full-width map. The Google Maps iframe (≈ 400 KB / 14 requests) is added
+         when the visitor scrolls near it; the facade stays on top until it loads. -->
+    <div ref="mapWrap" class="map-section__embed-wrap">
       <iframe
-        v-if="mapLoaded"
+        v-if="mapRequested"
+        ref="mapFrame"
         :src="MAP_EMBED_SRC"
         :title="mapTitle"
         class="map-section__embed"
-        loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
         allowfullscreen
+        @load="onMapLoad"
       />
-      <div v-else class="map-section__facade">
+      <div v-if="!mapReady" class="map-section__facade">
         <div class="map-section__facade-card">
           <span class="map-section__facade-pin" aria-hidden="true">
             <LucideIcon name="map-pin" :size="22" color="#fff" />
@@ -46,7 +48,7 @@
               type="button"
               class="btn btn-primary map-section__facade-btn"
               :aria-label="mapTitle"
-              @click="mapLoaded = true"
+              @click="requestMap('click')"
             >
               <LucideIcon name="navigation" :size="15" color="#fff" />
               {{ t('nav.map') }}
@@ -108,8 +110,51 @@ const localePath = useLocalePath()
 const MAPS_LINK = 'https://www.google.com/maps/dir//Hostal+Sol,+Calle+Benavente,+2,+3%C2%BA,+49014+Zamora,+Espa%C3%B1a/@41.5062474,-5.7435342,18z/'
 const MAP_EMBED_SRC = 'https://maps.google.com/maps?q=Hostal+Sol,+Calle+Benavente,+2,+49014+Zamora+Espa%C3%B1a&output=embed&z=17'
 
-// Iframe is only injected after an explicit click (false on SSR and hydration).
-const mapLoaded = ref(false)
+const track = useTrack()
+const mapWrap = ref<HTMLElement | null>(null)
+const mapFrame = ref<HTMLIFrameElement | null>(null)
+// Both false on SSR and hydration, so the iframe never competes with the hero.
+const mapRequested = ref(false)
+const mapReady = ref(false)
+let mapTrigger = ''
+let requestedAt = 0
+let interacted = false
+let observer: IntersectionObserver | undefined
+
+function requestMap(trigger: 'scroll' | 'click') {
+  observer?.disconnect()
+  if (mapRequested.value) return
+  mapTrigger = trigger
+  requestedAt = performance.now()
+  mapRequested.value = true
+}
+
+function onMapLoad() {
+  if (mapReady.value) return
+  mapReady.value = true
+  track('map-loaded', { trigger: mapTrigger, ms: Math.round(performance.now() - requestedAt) })
+}
+
+// Clicks inside a cross-origin iframe are invisible to the page; focus moving
+// into it is the only sign that somebody is using the map.
+function onWindowBlur() {
+  if (interacted || !mapFrame.value || document.activeElement !== mapFrame.value) return
+  interacted = true
+  track('map-interaction')
+}
+
+onMounted(() => {
+  window.addEventListener('blur', onWindowBlur)
+  if (!mapWrap.value) return
+  observer = new IntersectionObserver((entries) => {
+    if (entries.some(e => e.isIntersecting)) requestMap('scroll')
+  }, { rootMargin: '300px 0px' })
+  observer.observe(mapWrap.value)
+})
+onBeforeUnmount(() => {
+  observer?.disconnect()
+  window.removeEventListener('blur', onWindowBlur)
+})
 // Unique, descriptive title from existing strings, e.g. "Cómo llegar — Hostal Sol Zamora, Calle Benavente, 2 — 3ª planta"
 const mapTitle = computed(() => `${t('map.title')} — Hostal Sol Zamora, ${t('map.address')}`)
 
@@ -179,11 +224,13 @@ const chips = [
 .map-section__arrive-btn { font-size: 14px; align-self: flex-start; }
 
 /* Map embed */
-.map-section__embed-wrap { width: 100%; height: 420px; margin-top: 28px; }
+.map-section__embed-wrap { position: relative; width: 100%; height: 420px; margin-top: 28px; }
 .map-section__embed { width: 100%; height: 100%; border: none; display: block; }
 
-/* Static facade shown until the user asks for the interactive map */
+/* Static facade shown until the interactive map has loaded */
 .map-section__facade {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   display: flex;
