@@ -79,6 +79,7 @@
 </template>
 
 <script setup lang="ts">
+const { t } = useI18n()
 useSeo({
   title:       'Política de Cookies',
   description: 'Política de cookies del sitio web del Hostal Sol Zamora. Conoce qué cookies utilizamos y cómo gestionarlas.',

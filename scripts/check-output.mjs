@@ -7,7 +7,8 @@ const root = process.argv[2] ?? '.output/public'
 const withFaqDetails = !process.argv.includes('--no-faq-details')
 const site = 'https://hostalsolzamora.com'
 const locales = readdirSync('i18n/locales').map(f => f.replace('.json', ''))
-const everywhere = ['', 'faq', 'galeria', 'reserva', 'parking', 'checkin', 'sobre-nosotros', 'contacto']
+const everywhere = ['', 'faq', 'galeria', 'reserva', 'parking', 'checkin', 'sobre-nosotros', 'contacto',
+  'terminos-y-condiciones', 'politica-de-cookies-ue']
 const spanishAndEnglish = ['seguridad', 'semana-santa-zamora', 'peregrinos-via-de-la-plata-zamora']
 
 const errors = []
@@ -20,6 +21,7 @@ const sitemap = ['es-ES', 'en-GB'].map((l) => {
 }).join('')
 
 let pages = 0
+const links = new Map() // internal link -> first page that has it
 for (const locale of locales) {
   const paths = ['es', 'en'].includes(locale) ? [...everywhere, ...spanishAndEnglish] : everywhere
   for (const page of paths) {
@@ -38,11 +40,21 @@ for (const locale of locales) {
     if (!imageFile || !existsSync(imageFile)) fail(`og:image missing: ${image}`)
     else if (statSync(imageFile).size > 600_000) fail(`og:image too heavy for WhatsApp: ${image}`)
 
+    for (const [, href] of html.matchAll(/<a\b[^>]*?\shref="(\/[^"?#]*)/g)) {
+      if (!links.has(href)) links.set(href, path)
+    }
+
     // Untranslated keys would show up as visible text, e.g. >pages.faq.title<
     const visible = html.replace(/<(script|style)[\s\S]*?<\/\1>/g, '')
     const key = visible.match(/>\s*((?:pages|nav|homeSecurity|footer|reserve|map)\.[\w.]+)\s*</)
     if (key) fail(`untranslated key: ${key[1]}`)
   }
+}
+
+for (const [href, from] of links) {
+  if (!withFaqDetails && /\/faq\/./.test(href)) continue
+  const target = file(href.slice(1))
+  if (!existsSync(join(target, 'index.html')) && !(existsSync(target) && statSync(target).isFile())) errors.push(`/${from} links to a missing page: ${href}`)
 }
 
 for (const page of spanishAndEnglish) {
@@ -66,4 +78,4 @@ if (errors.length) {
   console.error(`${errors.length} problems in ${root}:\n- ${errors.slice(0, 40).join('\n- ')}`)
   process.exit(1)
 }
-console.log(`${pages} main pages checked, no problems`)
+console.log(`${pages} main pages and ${links.size} internal links checked, no problems`)
