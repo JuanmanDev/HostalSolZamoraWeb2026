@@ -1086,7 +1086,7 @@
       },
       {
         "q": "Recibín unha mensaxe que me pide verificar ou pagar a miña reserva cunha ligazón. É vosa?",
-        "a": "Non. Hai unha vaga de mensaxes falsas, sobre todo por WhatsApp, que se fan pasar por aloxamentos e plataformas de reserva. Din que debes verificar a reserva ou pagar con urxencia mediante unha ligazón, ou que a habitación se liberará se non o fas en 24 horas. É unha estafa: non premas a ligazón nin escribas os datos da túa tarxeta. Nunca che pediremos un pago por WhatsApp, e a túa reserva nunca se cancelará por non facer un pago urxente. Só poderiamos pedirche a tarxeta se a reserva está sen pagar e, cando xa a temos, non a volvemos pedir. Se alguén che pide un pago, chámanos ao +34 980 533 152 antes de facelo. Se recibes unha destas mensaxes, reenvíanola por email a hostalsol{'@'}outlook.com co número, o texto e todos os detalles que poidas, e avisa tamén a Booking.com se reservaches alí.",
+        "a": "Case seguro que non. Hai unha vaga de mensaxes falsas, sobre todo por WhatsApp, que se fan pasar por aloxamentos e plataformas de reserva. Din que debes verificar a reserva ou pagar con urxencia mediante unha ligazón, ou que a habitación se liberará se non o fas en 24 horas. É unha estafa: non premas a ligazón nin escribas os datos da túa tarxeta. A túa reserva nunca se cancelará por non facer un pago urxente. Só en casos excepcionais, se está sen pagar, podemos enviarche por WhatsApp, desde o +34 639 980 253, unha ligazón de direct-book.com ou os datos para unha transferencia. Só poderiamos pedirche a tarxeta se a reserva está sen pagar e, cando xa a temos, non a volvemos pedir. Se alguén che pide un pago, chámanos ao +34 980 533 152 antes de facelo. Se recibes unha destas mensaxes, reenvíanola por email a hostalsol{'@'}outlook.com co número, o texto e todos os detalles que poidas, e avisa tamén a Booking.com se reservaches alí.",
         "tags": [
           "estafa",
           "fraude",
@@ -1723,7 +1723,7 @@
         "Que actúes nuns minutos para non perder a reserva.",
         "Que instales un programa ou unha aplicación para xestionar a túa reserva."
       ],
-      "payNote": "Case todas as reservas se fan na nosa web ou en plataformas como Booking.com, e é alí onde pos a tarxeta. Nós só poderiamos pedircha se a reserva está sen pagar, algo moi pouco frecuente, e cando xa a temos non a volvemos pedir. En casos puntuais tamén acordamos unha transferencia bancaria. Antes de dar a túa tarxeta, facer unha transferencia ou pagar por unha ligazón, aínda que pareza de Chekin, chámanos ao número oficial e confirma connosco o importe e a conta.",
+      "payNote": "Case todas as reservas se fan na nosa web ou en plataformas como Booking.com, e é alí onde pos a tarxeta. Nós só poderiamos pedircha se a reserva está sen pagar, algo moi pouco frecuente, e cando xa a temos non a volvemos pedir. En casos excepcionais, se está sen pagar, podemos enviarche por WhatsApp, desde o +34 639 980 253, unha ligazón de direct-book.com ou os datos para unha transferencia bancaria, aínda que preferimos evitalo. Antes de dar a túa tarxeta, facer unha transferencia ou pagar por unha ligazón, aínda que pareza de Chekin, chámanos ao número oficial e confirma connosco o importe e a conta.",
       "servicesTitle": "Servizos que usamos: comproba sempre o enderezo",
       "servicesIntro": "Estes son os programas cos que traballamos e que podes atopar como hóspede. Antes de escribir nada, mira o enderezo completo na barra do navegador.",
       "services": [
