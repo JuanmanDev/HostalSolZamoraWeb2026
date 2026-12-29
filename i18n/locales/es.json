@@ -208,7 +208,7 @@
       },
       {
         "title": "Sin pagos urgentes",
-        "text": "Nunca te pediremos un pago por WhatsApp ni con prisas para no perder la reserva."
+        "text": "No te metemos prisa para pagar, y si ya nos has dado la tarjeta no te la pedimos otra vez."
       },
       {
         "title": "Ante la duda, pregúntanos",
@@ -1123,7 +1123,7 @@
       },
       {
         "q": "He recibido un mensaje que me pide verificar o pagar mi reserva con un enlace. ¿Es vuestro?",
-        "a": "No. Hay una oleada de mensajes falsos, sobre todo por WhatsApp, que se hacen pasar por alojamientos y plataformas de reserva. Dicen que debes verificar la reserva o pagar con urgencia mediante un enlace, o que la habitación se liberará si no lo haces en 24 horas. Es una estafa: no pulses el enlace ni escribas los datos de tu tarjeta. Nunca te pediremos un pago por WhatsApp, y tu reserva nunca se cancelará por no hacer un pago urgente. El único pago que podríamos pedirte se hace exclusivamente a través de guest.chekin.com. Si recibes uno de estos mensajes, envíanos una captura con el número y el texto por WhatsApp al +34 639 980 253 o por email a hostalsol{'@'}outlook.com, y avisa también a Booking.com si reservaste allí.",
+        "a": "No. Hay una oleada de mensajes falsos, sobre todo por WhatsApp, que se hacen pasar por alojamientos y plataformas de reserva. Dicen que debes verificar la reserva o pagar con urgencia mediante un enlace, o que la habitación se liberará si no lo haces en 24 horas. Es una estafa: no pulses el enlace ni escribas los datos de tu tarjeta. Nunca te pediremos un pago por WhatsApp, y tu reserva nunca se cancelará por no hacer un pago urgente. Solo podríamos pedirte la tarjeta si la reserva está sin pagar y, cuando ya la tenemos, no volvemos a pedirla. Si alguien te pide un pago, llámanos al +34 980 533 152 antes de hacerlo. Si recibes uno de estos mensajes, reenvíanoslo por email a hostalsol{'@'}outlook.com con el número, el texto y todos los detalles que puedas, y avisa también a Booking.com si reservaste allí.",
         "tags": [
           "estafa",
           "fraude",
@@ -1138,14 +1138,14 @@
         ],
         "links": [
           {
-            "label": "Enviar captura por WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Enviar email",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Escribir por WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1833,13 +1833,13 @@
       ],
       "noTitle": "Lo que no te pediremos nunca",
       "no": [
-        "Los datos de tu tarjeta por correo, SMS, WhatsApp o teléfono.",
+        "Otra vez los datos de tu tarjeta, si ya has pagado o ya nos la has dado para pagar la reserva.",
         "Que pagues o confirmes otra vez una reserva ya confirmada desde un enlace.",
         "Códigos de tu banco, contraseñas o códigos que te lleguen por SMS.",
         "Que actúes en unos minutos para no perder la reserva.",
         "Que instales un programa o una aplicación para gestionar tu reserva."
       ],
-      "payNote": "Solo tienes que poner tu tarjeta cuando eres tú quien hace la reserva, en nuestro motor de reservas o en la plataforma que elijas. Si queda algo pendiente, lo normal es pagarlo en el hostal. Si algún mensaje te pide pagar por un enlace, aunque parezca de Chekin, llámanos antes de hacerlo.",
+      "payNote": "Casi todas las reservas se hacen en nuestra web o en plataformas como Booking.com, y es allí donde pones la tarjeta. Solo podríamos pedírtela nosotros si la reserva está sin pagar, algo muy poco frecuente, y cuando ya la tenemos no volvemos a pedirla. En casos puntuales también acordamos una transferencia bancaria. Antes de dar tu tarjeta, hacer una transferencia o pagar por un enlace, aunque parezca de Chekin, llámanos al número oficial y confirma con nosotros el importe y la cuenta.",
       "servicesTitle": "Servicios que usamos: comprueba siempre la dirección",
       "servicesIntro": "Estos son los programas con los que trabajamos y que puedes encontrarte como huésped. Antes de escribir nada, mira la dirección completa en la barra del navegador.",
       "services": [

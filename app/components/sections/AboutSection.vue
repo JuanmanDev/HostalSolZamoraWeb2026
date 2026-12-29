@@ -75,6 +75,11 @@ const chips = [
   margin: 0 0 20px;
 }
 
+/* Long words, e.g. German "Hotelgeschichte", overflow the smallest phones */
+@media (max-width: 360px) {
+  .about__title { hyphens: auto; overflow-wrap: anywhere; }
+}
+
 .about__body {
   color: #5a5a50;
   line-height: 1.8;

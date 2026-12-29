@@ -207,7 +207,7 @@
       },
       {
         "title": "No urgent payments",
-        "text": "We will never ask you for a payment on WhatsApp, or rush you to pay so you do not lose your booking."
+        "text": "We do not rush you to pay, and once you have given us your card we do not ask for it again."
       },
       {
         "title": "If in doubt, ask us",
@@ -1128,7 +1128,7 @@
       },
       {
         "q": "I received a message asking me to verify or pay for my booking via a link. Is it from you?",
-        "a": "No. There's a wave of fake messages, mostly on WhatsApp, pretending to come from accommodation providers and booking platforms. They say you must verify your booking or pay urgently through a link, or that the room will be released if you don't do so within 24 hours. It's a scam: don't tap the link or enter your card details. We will never ask you for a payment on WhatsApp, and your booking will never be cancelled for not making an urgent payment. The only payment we might ask you for is made exclusively through guest.chekin.com. If you receive one of these messages, send us a screenshot showing the number and the text by WhatsApp to +34 639 980 253 or by email to hostalsol{'@'}outlook.com, and also report it to Booking.com if you booked there.",
+        "a": "No. There's a wave of fake messages, mostly on WhatsApp, pretending to come from accommodation providers and booking platforms. They say you must verify your booking or pay urgently through a link, or that the room will be released if you don't do so within 24 hours. It's a scam: don't tap the link or enter your card details. We will never ask you for a payment on WhatsApp, and your booking will never be cancelled for not making an urgent payment. We might only ask you for your card if the booking has not been paid, and once we have it we do not ask again. If anyone asks you for a payment, call us on +34 980 533 152 before you make it. If you receive one of these messages, forward it to us by email at hostalsol{'@'}outlook.com with the number, the text and as much detail as you can, and also report it to Booking.com if you booked there.",
         "tags": [
           "scam",
           "fraud",
@@ -1143,14 +1143,14 @@
         ],
         "links": [
           {
-            "label": "Send screenshot via WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Send email",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Message us on WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1836,13 +1836,13 @@
       ],
       "noTitle": "What we will never ask for",
       "no": [
-        "Your card details by email, SMS, WhatsApp or phone.",
+        "Your card details again, if you have already paid or already gave them to us to pay for your booking.",
         "To pay for or confirm an already confirmed booking again through a link.",
         "Bank codes, passwords or codes sent to you by SMS.",
         "To act within minutes or lose your booking.",
         "To install a program or an app to manage your booking."
       ],
-      "payNote": "You only need to enter your card when you are the one making the booking, in our booking engine or on the platform you choose. Anything left to pay is normally paid at the hostel. If a message asks you to pay through a link, even one that looks like Chekin, call us before you do.",
+      "payNote": "Almost all bookings are made on our website or on platforms like Booking.com, and that is where you enter your card. We might only ask you for it ourselves if the booking has not been paid, which is very rare, and once we have it we do not ask again. In specific cases we also agree on a bank transfer. Before you give your card, make a transfer or pay through a link, even one that looks like Chekin, call us on the official number and confirm the amount and the account with us.",
       "servicesTitle": "Services we use: always check the address",
       "servicesIntro": "These are the services we work with that you may come across as a guest. Before you type anything, look at the full address in your browser.",
       "services": [

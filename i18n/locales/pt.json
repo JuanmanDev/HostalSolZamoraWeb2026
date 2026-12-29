@@ -38,7 +38,8 @@
     "contact": "Contacto",
     "about": "Sobre nós",
     "search": "Pesquisar",
-    "searchPlaceholder": "Pesquisar quartos, serviços, dúvidas..."
+    "searchPlaceholder": "Pesquisar quartos, serviços, dúvidas...",
+    "seguridad": "Segurança"
   },
   "hero": {
     "tag": "Centro histórico · Zamora",
@@ -193,6 +194,26 @@
     "openIn": "Abrir em",
     "guideNote": "Calle Benavente 2, se a porta não estiver aberta, toque ao 3.º andar e suba pelas escadas ou elevador.",
     "guideLinkText": "→ Guia completo de chegada"
+  },
+  "homeSecurity": {
+    "tag": "Segurança",
+    "title": "Reserva com tranquilidade",
+    "lead": "Há burlões que se fazem passar por hotéis e hostais. Explicamos-te como reconhecer as nossas mensagens e o que fazer se algo não te parecer bem.",
+    "points": [
+      {
+        "title": "Verifica o endereço",
+        "text": "Reservas em direct-book.com e fazes o check-in em guest.chekin.com."
+      },
+      {
+        "title": "Sem pagamentos urgentes",
+        "text": "Não te apressamos para pagar e, se já nos deste o cartão, não to pedimos outra vez."
+      },
+      {
+        "title": "Em caso de dúvida, pergunta-nos",
+        "text": "Reencaminha a mensagem para hostalsol{'@'}outlook.com ou liga-nos antes de fazeres seja o que for."
+      }
+    ],
+    "cta": "Ver o guia de segurança"
   },
   "parking": {
     "title": "Guia de estacionamento",
@@ -1070,7 +1091,7 @@
       },
       {
         "q": "Recebi uma mensagem a pedir para verificar ou pagar a minha reserva através de um link. É vossa?",
-        "a": "Não. Há uma vaga de mensagens falsas, sobretudo por WhatsApp, que se fazem passar por alojamentos e plataformas de reserva. Dizem que tens de verificar a reserva ou pagar com urgência através de um link, ou que o quarto será libertado se não o fizeres em 24 horas. É uma burla: não carregues no link nem escrevas os dados do teu cartão. Nunca te pediremos um pagamento por WhatsApp, e a tua reserva nunca será cancelada por não fazeres um pagamento urgente. O único pagamento que te poderíamos pedir é feito exclusivamente através de guest.chekin.com. Se receberes uma destas mensagens, envia-nos uma captura de ecrã com o número e o texto por WhatsApp para o +34 639 980 253 ou por email para hostalsol{'@'}outlook.com, e avisa também o Booking.com se reservaste lá.",
+        "a": "Não. Há uma vaga de mensagens falsas, sobretudo por WhatsApp, que se fazem passar por alojamentos e plataformas de reserva. Dizem que tens de verificar a reserva ou pagar com urgência através de um link, ou que o quarto será libertado se não o fizeres em 24 horas. É uma burla: não carregues no link nem escrevas os dados do teu cartão. Nunca te pediremos um pagamento por WhatsApp, e a tua reserva nunca será cancelada por não fazeres um pagamento urgente. Só te poderíamos pedir o cartão se a reserva estiver por pagar e, quando já o temos, não voltamos a pedi-lo. Se alguém te pedir um pagamento, liga-nos para o +34 980 533 152 antes de o fazeres. Se receberes uma destas mensagens, reencaminha-a por email para hostalsol{'@'}outlook.com com o número, o texto e todos os detalhes que puderes, e avisa também o Booking.com se reservaste lá.",
         "tags": [
           "burla",
           "fraude",
@@ -1086,14 +1107,14 @@
         ],
         "links": [
           {
-            "label": "Enviar captura por WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Enviar email",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Escrever por WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1669,6 +1690,270 @@
       "fSent": "Obrigado! A tua mensagem foi preparada no teu cliente de email. Se não abrir, escreve-nos diretamente para hostalsol{'@'}outlook.com.",
       "parkingNote": "Se a tua dúvida é sobre estacionamento, preparámos um guia completo com todas as opções próximas:",
       "parkingLink": "Ver guia de estacionamento →"
+    },
+    "seguridad": {
+      "title": "Segurança: como reconhecer uma mensagem nossa",
+      "description": "O que o Hostal Sol te enviará e o que nunca te pedirá, os nossos telefones e endereços oficiais, e o que fazer se receberes uma mensagem suspeita.",
+      "tag": "Segurança",
+      "heading": "Como saber se uma mensagem é nossa",
+      "lead": "Há burlões que se fazem passar por alojamentos e que, por vezes, conhecem dados reais de uma reserva. Aqui tens o que podes esperar de nós, o que nunca te pediremos e o que fazer em cada caso.",
+      "ruleTitle": "Em caso de dúvida, para e liga-nos tu",
+      "ruleBody": "Não respondas nem carregues em links. Contacta-nos através dos dados desta página, mesmo que a mensagem saiba o teu nome, as tuas datas ou o valor da tua reserva.",
+      "call": "Ligar para o hostal",
+      "whatsapp": "Escrever por WhatsApp",
+      "officialTitle": "Os nossos contactos oficiais",
+      "officialNote": "Às vezes ligamos com número oculto. Se isso acontecer e não tiveres a certeza, não dês nenhum dado: desliga e liga-nos tu para o número oficial. Não nos incomoda nada.",
+      "phoneLabel": "Telefone",
+      "waLabel": "WhatsApp",
+      "emailLabel": "Email",
+      "webLabel": "Site",
+      "yesTitle": "O que podes receber",
+      "yes": [
+        "A confirmação da tua reserva, logo depois de a fazeres.",
+        "Um convite do Chekin para fazeres o check-in online, com os dados exigidos por lei.",
+        "Informações sobre a tua chegada, o estacionamento ou a tua estadia, ou a resposta a algo que nos tenhas perguntado.",
+        "A tua fatura, se a pediste."
+      ],
+      "noTitle": "O que nunca te pediremos",
+      "no": [
+        "Outra vez os dados do teu cartão, se já pagaste ou se já nos deste o cartão para pagar a reserva.",
+        "Que pagues ou confirmes outra vez, através de um link, uma reserva já confirmada.",
+        "Códigos do teu banco, palavras-passe ou códigos que recebas por SMS.",
+        "Que faças algo em poucos minutos para não perderes a reserva.",
+        "Que instales um programa ou uma aplicação para gerir a tua reserva."
+      ],
+      "payNote": "Quase todas as reservas são feitas no nosso site ou em plataformas como o Booking.com, e é aí que introduzes o cartão. Nós só to poderíamos pedir se a reserva estiver por pagar, algo muito pouco frequente, e, quando já o temos, não voltamos a pedi-lo. Em casos pontuais também combinamos uma transferência bancária. Antes de dares o teu cartão, fazeres uma transferência ou pagares através de um link, mesmo que pareça do Chekin, liga-nos para o número oficial e confirma connosco o valor e a conta.",
+      "servicesTitle": "Serviços que usamos: verifica sempre o endereço",
+      "servicesIntro": "Estes são os programas com que trabalhamos e que podes encontrar como hóspede. Antes de escreveres seja o que for, vê o endereço completo na barra do navegador.",
+      "services": [
+        {
+          "name": "Motor de reservas",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "É aqui que reservas e pagas quando reservas diretamente connosco. O segundo endereço leva-te ao primeiro, por isso verás direct-book.com. Se reservares sem sair da nossa página inicial, na barra continuarás a ver hostalsolzamora.com."
+        },
+        {
+          "name": "Little Hotelier, da SiteMinder",
+          "urls": [],
+          "desc": "O programa com que gerimos o calendário e as reservas. O motor de reservas é deles, por isso podes ver os nomes Little Hotelier, SiteMinder ou The Booking Button. Não tens de criar nenhuma conta nem de entrar nele."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Check-in online. É normal que te peça os dados e uma foto do documento de identidade. Se te pedir um pagamento, liga-nos antes de o fazeres."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "O programa com que gerimos reservas e faturas. Se receberes um link deste serviço, confirma-o connosco por telefone ou WhatsApp antes de escreveres qualquer dado."
+        },
+        {
+          "name": "Booking.com ou Expedia",
+          "urls": [],
+          "desc": "Se reservaste numa destas plataformas, entra tu na aplicação ou no site dela e vê aí as mensagens. Não uses links que te cheguem por outra via."
+        }
+      ],
+      "servicesFail": "Um link falha, não carrega ou parece-te estranho? Avisa-nos. Se não conseguires fazer o check-in online, fazemo-lo contigo quando chegares.",
+      "fakeTitle": "Desconfia de emails e links parecidos",
+      "fakeIntro": "O nosso único email é hostalsol{'@'}outlook.com. As confirmações e o check-in podem chegar-te através dos serviços acima. Qualquer outro endereço que use o nosso nome não é nosso, por muito parecido que seja.",
+      "fakeCaption": "Exemplos de endereços falsos",
+      "fakeReal": "O verdadeiro",
+      "fakeFake": "Uma imitação",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "Num link, o que conta é o final da parte que vem antes da primeira barra (/). Nos exemplos falsos, o site real é sempre example.com.",
+        "Procura letras trocadas: um zero em vez de um o, um i maiúsculo em vez de um l, ou um hífen a mais.",
+        "O nome que aparece como remetente, «Hostal Sol Zamora», pode ser posto por qualquer pessoa.",
+        "Nem sequer o endereço correto é uma garantia, porque também pode ser falsificado. Se a mensagem te pedir dinheiro ou palavras-passe, ou te apressar, liga-nos."
+      ],
+      "dataTitle": "O que fazemos com os teus dados",
+      "dataIntro": "Cada serviço recebe dados diferentes, consoante a sua função.",
+      "data": [
+        {
+          "name": "Quando reservas",
+          "desc": "Nome, telefone, email, morada e dados de pagamento. Escreve-los no motor de reservas do Little Hotelier, não num formulário nosso. Se reservares no Booking.com ou na Expedia, é essa plataforma que os recolhe e nos passa os da tua reserva."
+        },
+        {
+          "name": "Quando fazes o check-in",
+          "desc": "Os dados do teu documento de identidade e os exigidos pelo Real Decreto 933/2021. São recolhidos com o Chekin, ou na receção, e somos obrigados a comunicá-los às autoridades."
+        },
+        {
+          "name": "Quando pedes uma fatura",
+          "desc": "Nome ou denominação social, número de identificação fiscal e morada fiscal. Usamo-los para a emitir com os nossos programas de gestão, Little Hotelier e Hotelier Tools."
+        },
+        {
+          "name": "Quando nos escreves",
+          "desc": "A tua mensagem chega ao nosso email do Outlook ou ao WhatsApp. Não nos envies por aí o teu cartão, as tuas palavras-passe nem fotos do teu documento."
+        }
+      ],
+      "dataRights": "Podes pedir-nos para ver, corrigir ou apagar os teus dados escrevendo para hostalsol{'@'}outlook.com. Alguns temos de os conservar porque a lei o exige. Se achares que não os tratamos bem, podes reclamar junto da Agência Espanhola de Proteção de Dados (aepd.es).",
+      "casesTitle": "O que fazer em cada caso",
+      "cases": [
+        {
+          "q": "Recebi uma mensagem suspeita",
+          "a": "Não carregues em nada, não respondas e não a apagues. Reencaminha-a por email para hostalsol{'@'}outlook.com, é melhor do que uma captura de ecrã. Mais abaixo explicamos-te como. Se tiveres dúvidas, liga-nos."
+        },
+        {
+          "q": "Carreguei no link, mas não escrevi nada",
+          "a": "Fecha a página e não descarregues nada. Se algum ficheiro foi descarregado, não o abras e passa o antivírus."
+        },
+        {
+          "q": "Introduzi os dados do meu cartão ou um código do banco",
+          "a": "Liga agora mesmo para o teu banco, para o número que aparece no teu cartão. Pede que o bloqueiem e verifica os movimentos. Depois, guarda a mensagem e apresenta queixa na polícia."
+        },
+        {
+          "q": "Escrevi uma palavra-passe",
+          "a": "Muda-a já, também nos outros sites onde uses a mesma, e ativa a verificação em dois passos."
+        },
+        {
+          "q": "Enviei uma foto do meu documento",
+          "a": "Avisa-nos para verificarmos se o link era o nosso. Se não era, apresenta queixa na polícia: poderiam usá-la para se fazerem passar por ti."
+        },
+        {
+          "q": "Alguém me ligou em nome do hostal",
+          "a": "Não dês dados nem pagues por telefone. Desliga e liga-nos tu."
+        }
+      ],
+      "helpNote": "Em Espanha também podes ligar gratuitamente para o 017, a linha de ajuda em cibersegurança do INCIBE, todos os dias das 8:00 às 23:00. Também atendem por WhatsApp no +34 900 116 117.",
+      "topicsTitle": "Guia rápido para te protegeres na internet",
+      "topicsIntro": "Serve para a reserva connosco e para qualquer outra. Abre o tema que te interessar.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Sinais de que uma mensagem é uma burla",
+          "items": [
+            "Apressa-te: «tens 24 horas» ou «vais perder a reserva».",
+            "Pede-te para pagar, verificar o cartão ou confirmar dados através de um link.",
+            "Pede-te um código que acabaste de receber por SMS.",
+            "Quer que continues por outro canal, por exemplo passar do Booking.com para o WhatsApp.",
+            "Sabe dados reais da tua reserva. Isso não prova que seja autêntica."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Como ver quem envia realmente um email",
+          "items": [
+            "No telemóvel, toca no nome do remetente para ver o endereço completo.",
+            "No computador, clica no nome ou na seta que está ao lado.",
+            "Lê o endereço desde o símbolo {'@'} até ao fim. É aí que costumam estar as armadilhas.",
+            "Se o endereço parecer correto mas a mensagem for estranha, pergunta na mesma."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Como verificar um link antes de o abrir",
+          "items": [
+            "No computador, passa o rato por cima sem clicar e vê o endereço que aparece.",
+            "No telemóvel, mantém o dedo sobre o link para veres o endereço antes de o abrir.",
+            "O cadeado do navegador só indica que a ligação é encriptada. Um site falso também pode tê-lo.",
+            "Desconfia dos links encurtados e dos códigos QR que levam a uma página de pagamento.",
+            "O mais seguro é não usar o link: escreve tu o endereço ou abre a aplicação oficial."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Pagar com cartão sem sustos",
+          "items": [
+            "Antes de aprovares um pagamento na aplicação do banco, lê o valor e o nome do comerciante.",
+            "Um código do banco serve para autorizar uma operação. Não o dês a ninguém, nem a quem disser que está a ligar do banco.",
+            "Se o teu banco oferecer cartões virtuais ou com limite, usa-os para comprar pela internet.",
+            "Ativa os avisos de movimentos para saberes na hora de qualquer débito."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Proteger a foto do teu documento",
+          "items": [
+            "Para o check-in, carrega-a apenas em guest.chekin.com ou mostra o documento na receção.",
+            "Não a envies por WhatsApp nem por email.",
+            "Se não quiseres fazer o check-in online, fazemo-lo contigo quando chegares."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Proteger o teu email e as tuas contas",
+          "items": [
+            "Usa uma palavra-passe diferente em cada site. Um gestor de palavras-passe ajuda-te a lembrá-las.",
+            "Ativa a verificação em dois passos, sobretudo no teu email e nos sites onde reservas.",
+            "O teu email é o mais importante: quem entrar nele pode ver as tuas reservas e mudar outras palavras-passe.",
+            "Verifica de vez em quando os dispositivos ligados e termina a sessão nos que não reconheceres."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Usar uma rede Wi-Fi em viagem",
+          "items": [
+            "Confirma o nome da rede com o pessoal antes de te ligares. No hostal, pergunta-nos.",
+            "Se uma rede Wi-Fi te pedir o cartão ou a palavra-passe do teu email, desliga-te dela.",
+            "Para entrares no teu banco, é melhor usares os dados móveis.",
+            "Mantém o telefone e o navegador atualizados."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Chamadas, SMS e WhatsApp",
+          "items": [
+            "O número que vês no ecrã pode ser falsificado. Se tiveres dúvidas, desliga e liga tu para o número oficial.",
+            "Nunca partilhes o código de verificação do WhatsApp: com ele podem ficar com a tua conta.",
+            "Não instales programas de controlo remoto porque alguém te pede por telefone.",
+            "A foto e o nome de um perfil do WhatsApp podem ser copiados por qualquer pessoa."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Se já caíste numa burla: o que fazer e por que ordem",
+          "items": [
+            "Liga para o teu banco, bloqueia o cartão e contesta os débitos que não reconheceres.",
+            "Muda as palavras-passe afetadas a partir de um dispositivo de confiança.",
+            "Guarda tudo: emails, mensagens, números, links e comprovativos. Não apagues nada.",
+            "Apresenta queixa na Polícia Nacional ou na Guardia Civil com essas provas.",
+            "Avisa-nos para que possamos verificar e alertar outros hóspedes."
+          ]
+        }
+      ],
+      "reportTitle": "Avisa-nos por email, agradecemos-te mesmo",
+      "reportBody": "Escreve-nos para hostalsol{'@'}outlook.com com todos os detalhes que puderes. Cada aviso ajuda-nos a proteger outros hóspedes.",
+      "reportBtn": "Enviar um aviso por email",
+      "reportSubject": "Aviso de mensagem suspeita",
+      "reportSteps": [
+        "Se for um email, reencaminha-o para nós em vez de fazeres uma captura de ecrã. O melhor é «Reencaminhar como anexo», porque conserva os dados que indicam de onde saiu. Se não encontrares essa opção, reencaminha-o da forma normal.",
+        "Se for um SMS, uma mensagem de WhatsApp ou uma chamada, envia-nos por email o número completo, o texto e uma captura de ecrã, se a tiveres.",
+        "Diz-nos em que dia e a que horas a recebeste, de que endereço ou número e onde fizeste a reserva.",
+        "Diz-nos se carregaste em algum link, abriste um ficheiro, escreveste dados ou pagaste alguma coisa.",
+        "Não nos envies o número do teu cartão, palavras-passe nem códigos."
+      ],
+      "reportDoubt": "Não sabes se é nosso? Pergunta-nos antes de fazeres seja o que for, por email, telefone ou WhatsApp. Mesmo que no fim não seja nada, preferimos que perguntes.",
+      "reportMail": [
+        "Olá,",
+        "Recebi uma mensagem suspeita. Estes são os detalhes:",
+        "- Data e hora:",
+        "- Endereço ou número de onde veio:",
+        "- Onde fiz a reserva (o vosso site, Booking.com, Expedia...):",
+        "- O que me pedia:",
+        "- Se carreguei num link, abri um ficheiro, escrevi dados ou paguei:",
+        "Anexo ou reencaminho a mensagem original."
+      ]
     }
   },
   "common": {

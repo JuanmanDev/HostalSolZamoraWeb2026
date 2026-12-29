@@ -5,7 +5,7 @@ import type { AgentTool } from '~/utils/modelContext'
 
 // Tools for AI agents that browse the site (WebMCP). They only read public
 // content or open a page: booking and paying stay in the visitor's hands.
-const { t, locale } = useI18n()
+const { t } = useI18n()
 const localePath = useLocalePath()
 const { search } = useSearch()
 const track = useTrack()
@@ -53,7 +53,7 @@ const tools: AgentTool[] = [
         bookingPage: absolute('/reserva'),
         bookingDomains: ['direct-book.com', 'app.thebookingbutton.com'],
         onlineCheckinDomain: 'guest.chekin.com',
-        securityAdvice: absolute(['es', 'en'].includes(locale.value) ? '/seguridad' : `${siteUrl}/en/seguridad`),
+        securityAdvice: absolute('/seguridad'),
       })
     },
   },

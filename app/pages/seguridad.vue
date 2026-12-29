@@ -29,7 +29,7 @@
       <dl class="sec-contacts">
         <div v-for="c in contacts" :key="c.label">
           <dt>{{ c.label }}</dt>
-          <dd><a :href="c.href">{{ c.text }}</a></dd>
+          <dd><a :href="c.href" dir="ltr">{{ c.text }}</a></dd>
         </div>
       </dl>
       <p class="sec-note">{{ t('pages.seguridad.officialNote') }}</p>
@@ -64,7 +64,7 @@
         <li v-for="(s, i) in services" :key="i">
           <h3>{{ s.name }}</h3>
           <div v-if="s.urls.length" class="sec-urls">
-            <code v-for="u in s.urls" :key="u">{{ u }}</code>
+            <code v-for="u in s.urls" :key="u" dir="ltr">{{ u }}</code>
           </div>
           <p>{{ s.desc }}</p>
         </li>
@@ -85,8 +85,8 @@
         </thead>
         <tbody>
           <tr v-for="f in fakes" :key="f.real">
-            <th scope="row">{{ f.real }}</th>
-            <td class="sec-fakes__bad">{{ f.fake }}</td>
+            <th scope="row"><bdi dir="ltr">{{ f.real }}</bdi></th>
+            <td class="sec-fakes__bad"><bdi dir="ltr">{{ f.fake }}</bdi></td>
           </tr>
         </tbody>
       </table>
@@ -147,10 +147,6 @@
 </template>
 
 <script setup lang="ts">
-// Spanish and English only, like the guides: safety instructions must not be
-// machine-translated into the other locales without a review.
-defineI18nRoute({ locales: ['es', 'en'] })
-
 const { t, tm, rt } = useI18n()
 const localePath = useLocalePath()
 
@@ -259,8 +255,8 @@ const reportHref = computed(() =>
 .sec-urls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
 
 .sec-fakes { border-collapse: collapse; margin: 20px 0; table-layout: fixed; width: 100%; }
-.sec-fakes caption { color: var(--dark-muted); font-size: 14px; padding-bottom: 8px; text-align: left; }
-.sec-fakes th, .sec-fakes td { border-bottom: 1px solid var(--border); font-size: 15px; overflow-wrap: anywhere; padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
+.sec-fakes caption { color: var(--dark-muted); font-size: 14px; padding-bottom: 8px; text-align: start; }
+.sec-fakes th, .sec-fakes td { border-bottom: 1px solid var(--border); font-size: 15px; overflow-wrap: anywhere; padding-block: 10px; padding-inline: 0 12px; text-align: start; vertical-align: top; }
 .sec-fakes tbody th, .sec-fakes td { color: var(--green); font-weight: 600; }
 .sec-fakes .sec-fakes__bad { color: #b3261e; }
 
@@ -270,10 +266,11 @@ const reportHref = computed(() =>
 .sec-topic { border-bottom: 1px solid var(--border); }
 .sec-topic summary { align-items: center; color: var(--dark); cursor: pointer; display: flex; font-size: 16px; font-weight: 600; gap: 12px; list-style: none; min-height: 52px; padding: 10px 0; }
 .sec-topic summary::-webkit-details-marker { display: none; }
-.sec-topic summary::before { border: solid var(--green); border-width: 0 2px 2px 0; content: ""; flex-shrink: 0; height: 8px; margin-left: 2px; rotate: -45deg; width: 8px; }
+.sec-topic summary::before { border: solid var(--green); border-width: 0 2px 2px 0; content: ""; flex-shrink: 0; height: 8px; margin-inline-start: 2px; rotate: -45deg; width: 8px; }
+[dir="rtl"] .sec-topic summary::before { rotate: 135deg; }
 .sec-topic[open] summary::before { rotate: 45deg; }
 .sec-topic summary:hover { color: var(--green); }
-.sec-topic ul { color: var(--dark-muted); display: grid; font-size: 15.5px; gap: 8px; line-height: 1.7; margin: 0; padding: 4px 0 20px 40px; }
+.sec-topic ul { color: var(--dark-muted); display: grid; font-size: 15.5px; gap: 8px; line-height: 1.7; margin: 0; padding-block: 4px 20px; padding-inline: 40px 0; }
 
 .page-content section { scroll-margin-top: 90px; }
 .sec-report { border-top: 1px solid var(--border); padding-top: 36px; }

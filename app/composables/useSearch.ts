@@ -27,7 +27,7 @@ function faqKeyword(rawTags: any[] | undefined, q: string, resolver: (v: any) =>
 }
 
 export function useSearch() {
-  const { tm, rt, t, locale } = useI18n()
+  const { tm, rt, t } = useI18n()
 
   const index = computed<SearchResult[]>(() => {
     const items: SearchResult[] = []
@@ -81,20 +81,16 @@ export function useSearch() {
         hidden: 'contacto contact telefono phone email formulario form mensaje write',
       },
       {
+        title: t('nav.seguridad'), description: t('pages.seguridad.description'),
+        route: '/seguridad', category: cat.page,
+        hidden: 'seguridad estafa fraude phishing correo falso sospechoso tarjeta scam fraud security suspicious',
+      },
+      {
         title: t('nav.home'), description: t('pages.home.description'),
         route: '/', category: cat.page,
         hidden: 'hostal sol zamora inicio home principal',
       },
     )
-
-    // The security page only exists in Spanish and English (defineI18nRoute)
-    if (['es', 'en'].includes(locale.value)) {
-      items.push({
-        title: t('nav.seguridad'), description: t('pages.seguridad.description'),
-        route: '/seguridad', category: cat.page,
-        hidden: 'seguridad estafa fraude phishing correo falso sospechoso tarjeta scam fraud security suspicious',
-      })
-    }
 
     // ── Contact quick-access ──────────────────────────────────────────────
     items.push(

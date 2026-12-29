@@ -38,7 +38,8 @@
     "contact": "Kontaktua",
     "about": "Guri buruz",
     "search": "Bilatu",
-    "searchPlaceholder": "Bilatu logelak, zerbitzuak, galderak..."
+    "searchPlaceholder": "Bilatu logelak, zerbitzuak, galderak...",
+    "seguridad": "Segurtasuna"
   },
   "hero": {
     "tag": "Alde Historikoa · Zamora",
@@ -193,6 +194,26 @@
     "openIn": "Ireki",
     "guideNote": "Calle Benavente 2; atea itxita badago, sakatu 3. solairua ateko interfonoan eta igo igogailuz edo eskaileraz.",
     "guideLinkText": "→ Iristeko argibide osoak"
+  },
+  "homeSecurity": {
+    "tag": "Segurtasuna",
+    "title": "Erreserbatu lasai",
+    "lead": "Badira hotelen eta hostalen itxurak egiten dituzten iruzurgileak. Hemen azaltzen dizugu nola ezagutu gure mezuak eta zer egin zerbait arraroa iruditzen bazaizu.",
+    "points": [
+      {
+        "title": "Egiaztatu helbidea",
+        "text": "Erreserba direct-book.com webgunean egiten duzu, eta check-ina guest.chekin.com webgunean."
+      },
+      {
+        "title": "Premiazko ordainketarik ez",
+        "text": "Ez dizugu presarik sartzen ordaintzeko, eta txartela eman badiguzu, ez dizugu berriro eskatzen."
+      },
+      {
+        "title": "Zalantzarik baduzu, galdetu",
+        "text": "Birbidali mezua hostalsol{'@'}outlook.com helbidera edo deitu iezaguzu ezer egin aurretik."
+      }
+    ],
+    "cta": "Ikusi segurtasun-gida"
   },
   "parking": {
     "title": "Aparkamendu Gida",
@@ -1067,7 +1088,7 @@
       },
       {
         "q": "Erreserba esteka baten bidez egiaztatzeko edo ordaintzeko eskatzen didan mezu bat jaso dut. Zuena da?",
-        "a": "Ez. Mezu faltsuen olatu bat dabil, batez ere WhatsApp bidez, ostatuen eta erreserba plataformen itxurak egiten dituena. Erreserba egiaztatu behar duzula edo esteka baten bidez presaka ordaindu behar duzula diote, edo 24 orduan egiten ez baduzu logela askatu egingo dela. Iruzurra da: ez sakatu esteka eta ez idatzi zure txartelaren daturik. Ez dizugu inoiz ordainketarik eskatuko WhatsApp bidez, eta zure erreserba ez da inoiz ezeztatuko premiazko ordainketa bat ez egiteagatik. Eska diezazukegun ordainketa bakarra guest.chekin.com bidez bakarrik egiten da. Mezu horietako bat jasotzen baduzu, bidali iezaguzu pantaila-argazki bat, zenbakiarekin eta testuarekin, WhatsApp bidez +34 639 980 253 zenbakira edo emailez hostalsol{'@'}outlook.com helbidera, eta jakinarazi Booking.com-i ere, bertan erreserbatu bazenuen.",
+        "a": "Ez. Mezu faltsuen olatu bat dabil, batez ere WhatsApp bidez, ostatuen eta erreserba plataformen itxurak egiten dituena. Erreserba egiaztatu behar duzula edo esteka baten bidez presaka ordaindu behar duzula diote, edo 24 orduan egiten ez baduzu logela askatu egingo dela. Iruzurra da: ez sakatu esteka eta ez idatzi zure txartelaren daturik. Ez dizugu inoiz ordainketarik eskatuko WhatsApp bidez, eta zure erreserba ez da inoiz ezeztatuko premiazko ordainketa bat ez egiteagatik. Erreserba ordaindu gabe badago bakarrik eska diezazukegu txartela, eta behin daukagunean ez dugu berriro eskatzen. Norbaitek ordainketa bat eskatzen badizu, deitu iezaguzu +34 980 533 152 zenbakira ordaindu aurretik. Mezu horietako bat jasotzen baduzu, birbidali iezaguzu emailez hostalsol{'@'}outlook.com helbidera, zenbakiarekin, testuarekin eta ahal dituzun xehetasun guztiekin, eta jakinarazi Booking.com-i ere, bertan erreserbatu bazenuen.",
         "tags": [
           "iruzurra",
           "maula",
@@ -1082,14 +1103,14 @@
         ],
         "links": [
           {
-            "label": "Pantaila-argazkia WhatsApp bidez bidali",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Emaila bidali",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Idatzi WhatsAppez",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1672,6 +1693,270 @@
       "fSent": "Eskerrik asko! Zure mezua posta bezeroan prestatu da. Irekitzen ez bada — idatzi zuzenean: hostalsol{'@'}outlook.com.",
       "parkingNote": "Zure galdera aparkamenduari buruzkoa bada, hurbileko aukera guztiekin gida osoa prestatu dugu:",
       "parkingLink": "Aparkamendu gida →"
+    },
+    "seguridad": {
+      "title": "Segurtasuna: nola ezagutu gure mezu bat",
+      "description": "Zer bidaliko dizun Hostal Sol-ek eta zer ez dizun inoiz eskatuko, gure telefono eta helbide ofizialak, eta zer egin mezu susmagarri bat jasoz gero.",
+      "tag": "Segurtasuna",
+      "heading": "Nola jakin mezu bat gurea den",
+      "lead": "Badira ostatuen itxurak egiten dituzten iruzurgileak, eta batzuetan erreserba baten benetako datuak ezagutzen dituzte. Hemen duzu zer espero dezakezun gugandik, zer ez dizugun inoiz eskatuko eta zer egin kasu bakoitzean.",
+      "ruleTitle": "Zalantzarik baduzu, gelditu eta deitu zuk guri",
+      "ruleBody": "Ez erantzun eta ez sakatu estekarik. Jarri gurekin harremanetan orri honetako datuen bidez, mezuak zure izena, zure datak edo zure erreserbaren zenbatekoa jakin arren.",
+      "call": "Deitu hostalera",
+      "whatsapp": "Idatzi WhatsAppez",
+      "officialTitle": "Gure kontaktu ofizialak",
+      "officialNote": "Batzuetan ezkutuko zenbakitik deitzen dugu. Hori gertatzen bazaizu eta ziur ez bazaude, ez eman daturik: eskegi eta deitu zuk zenbaki ofizialera. Ez digu batere enbarazurik egiten.",
+      "phoneLabel": "Telefonoa",
+      "waLabel": "WhatsApp",
+      "emailLabel": "Emaila",
+      "webLabel": "Webgunea",
+      "yesTitle": "Jaso dezakezuna",
+      "yes": [
+        "Zure erreserbaren berrespena, erreserba egin eta berehala.",
+        "Chekin-en gonbidapen bat check-ina online egiteko, legeak eskatzen dituen datuekin.",
+        "Zure iritsierari, aparkamenduari edo egonaldiari buruzko informazioa, edo galdetu diguzun zerbaiten erantzuna.",
+        "Zure faktura, eskatu baduzu."
+      ],
+      "noTitle": "Inoiz eskatuko ez dizuguna",
+      "no": [
+        "Zure txartelaren datuak berriro, dagoeneko ordaindu baduzu edo erreserba ordaintzeko txartela eman badiguzu.",
+        "Dagoeneko berretsita dagoen erreserba bat esteka baten bidez berriro ordaintzea edo berrestea.",
+        "Zure bankuko kodeak, pasahitzak edo SMS bidez iristen zaizkizun kodeak.",
+        "Minutu gutxiren buruan zerbait egitea, erreserba ez galtzeko.",
+        "Programa edo aplikazio bat instalatzea zure erreserba kudeatzeko."
+      ],
+      "payNote": "Ia erreserba guztiak gure webgunean edo Booking.com bezalako plataformetan egiten dira, eta han sartzen duzu txartela. Erreserba ordaindu gabe badago bakarrik eska diezazukegu guk txartela, eta hori oso gutxitan gertatzen da; behin daukagunean, ez dugu berriro eskatzen. Kasu jakin batzuetan banku-transferentzia bat ere adosten dugu. Zure txartela eman, transferentzia bat egin edo esteka baten bidez ordaindu aurretik, esteka Chekin-ena dela dirudien arren, deitu iezaguzu zenbaki ofizialera eta berretsi gurekin zenbatekoa eta kontua.",
+      "servicesTitle": "Erabiltzen ditugun zerbitzuak: egiaztatu beti helbidea",
+      "servicesIntro": "Hauek dira guk lanerako erabiltzen ditugun programak, gonbidatu gisa aurki ditzakezunak. Ezer idatzi aurretik, begiratu helbide osoa nabigatzailearen barran.",
+      "services": [
+        {
+          "name": "Erreserba-motorra",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "Hemen erreserbatzen eta ordaintzen duzu gurekin zuzenean erreserbatzen duzunean. Bigarren helbideak lehenengora eramaten zaitu; beraz, direct-book.com ikusiko duzu. Gure hasierako orritik irten gabe erreserbatzen baduzu, barran hostalsolzamora.com ikusten jarraituko duzu."
+        },
+        {
+          "name": "Little Hotelier, SiteMinder-ena",
+          "urls": [],
+          "desc": "Egutegia eta erreserbak eramateko erabiltzen dugun programa. Erreserba-motorra haiena da; horregatik ikus ditzakezu Little Hotelier, SiteMinder edo The Booking Button izenak. Ez duzu konturik sortu behar, ezta bertan sartu behar ere."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Online check-ina. Normala da zure datuak eta nortasun-agiriaren argazki bat eskatzea. Ordainketa bat eskatzen badizu, deitu iezaguzu ordaindu aurretik."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "Erreserbak eta fakturak kudeatzeko erabiltzen dugun programa. Zerbitzu honen esteka bat jasotzen baduzu, berretsi gurekin telefonoz edo WhatsAppez inolako daturik idatzi aurretik."
+        },
+        {
+          "name": "Booking.com edo Expedia",
+          "urls": [],
+          "desc": "Plataforma horietako batean erreserbatu bazenuen, sartu zu zeu haren aplikazioan edo webgunean eta begiratu han mezuak. Ez erabili beste bide batetik iristen zaizkizun estekak."
+        }
+      ],
+      "servicesFail": "Esteka batek huts egiten du, ez da kargatzen edo arraroa iruditzen zaizu? Jakinarazi iezaguzu. Ezin baduzu check-ina online egin, zurekin egingo dugu iristean.",
+      "fakeTitle": "Ez fidatu antzeko email eta estekez",
+      "fakeIntro": "Gure email helbide bakarra hostalsol{'@'}outlook.com da. Berrespenak eta check-ina goiko zerbitzuetatik irits dakizkizuke. Gure izena erabiltzen duen beste edozein helbide ez da gurea, oso antzekoa izan arren.",
+      "fakeCaption": "Helbide faltsuen adibideak",
+      "fakeReal": "Benetakoa",
+      "fakeFake": "Imitazio bat",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "Esteka batean, lehen barraren (/) aurretik dagoen zatiaren amaiera da kontuan hartu beharrekoa. Adibide faltsuetan, benetako webgunea example.com da beti.",
+        "Bilatu aldatutako letrak: zero bat o baten ordez, i larri bat l baten ordez, edo soberako marratxo bat.",
+        "Bidaltzaile gisa agertzen den izena, «Hostal Sol Zamora», edonork jar dezake.",
+        "Helbide zuzena bera ere ez da bermea, hori ere faltsutu daitekeelako. Mezuak dirua edo pasahitzak eskatzen badizkizu, edo presa sartzen badizu, deitu iezaguzu."
+      ],
+      "dataTitle": "Zer egiten dugun zure datuekin",
+      "dataIntro": "Zerbitzu bakoitzak datu desberdinak jasotzen ditu, zertarako den kontuan hartuta.",
+      "data": [
+        {
+          "name": "Erreserbatzen duzunean",
+          "desc": "Izena, telefonoa, emaila, posta-helbidea eta ordainketa-datuak. Little Hotelier-en erreserba-motorrean idazten dituzu, ez gure formulario batean. Booking.com-en edo Expedia-n erreserbatzen baduzu, plataforma horrek biltzen ditu, eta zure erreserbakoak pasatzen dizkigu."
+        },
+        {
+          "name": "Check-ina egiten duzunean",
+          "desc": "Zure nortasun-agiriko datuak eta 933/2021 Errege Dekretuak eskatzen dituenak. Chekin bidez edo harreran biltzen dira, eta agintariei jakinaraztera behartuta gaude."
+        },
+        {
+          "name": "Faktura bat eskatzen duzunean",
+          "desc": "Izena edo sozietatearen izena, IFZ edo IFK eta helbide fiskala. Faktura gure kudeaketa-programekin egiteko erabiltzen ditugu, Little Hotelier eta Hotelier Tools."
+        },
+        {
+          "name": "Idazten diguzunean",
+          "desc": "Zure mezua gure Outlook postontzira edo WhatsAppera iristen da. Ez bidali hortik zure txartela, zure pasahitzak edo zure agiriaren argazkiak."
+        }
+      ],
+      "dataRights": "Zure datuak ikusteko, zuzentzeko edo ezabatzeko eska diezagukezu, hostalsol{'@'}outlook.com helbidera idatzita. Datu batzuk gorde egin behar ditugu, legeak hala eskatzen duelako. Ondo tratatzen ez ditugula uste baduzu, Datuak Babesteko Espainiako Agentzian (aepd.es) erreklamazioa jar dezakezu.",
+      "casesTitle": "Zer egin kasu bakoitzean",
+      "cases": [
+        {
+          "q": "Mezu susmagarri bat jaso dut",
+          "a": "Ez sakatu ezer, ez erantzun eta ez ezabatu. Birbidali iezaguzu emailez hostalsol{'@'}outlook.com helbidera; hobe da pantaila-argazki bat baino. Beherago azaltzen dizugu nola egin. Zalantzarik baduzu, deitu iezaguzu."
+        },
+        {
+          "q": "Esteka sakatu dut, baina ez dut ezer idatzi",
+          "a": "Itxi orria eta ez deskargatu ezer. Fitxategiren bat deskargatu bada, ez ireki eta pasatu antibirusa."
+        },
+        {
+          "q": "Nire txartelaren datuak edo bankuko kode bat sartu ditut",
+          "a": "Deitu oraintxe bertan zure bankura, zure txartelean agertzen den zenbakira. Eskatu txartela blokeatzeko, eta begiratu zuk mugimenduak. Ondoren, gorde mezua eta jarri salaketa polizian."
+        },
+        {
+          "q": "Pasahitz bat idatzi dut",
+          "a": "Aldatu berehala, baita pasahitz bera erabiltzen duzun gainerako lekuetan ere, eta aktibatu bi urratseko egiaztapena."
+        },
+        {
+          "q": "Nire agiriaren argazki bat bidali dut",
+          "a": "Jakinarazi iezaguzu, esteka gurea zen egiaztatzeko. Gurea ez bazen, jarri salaketa polizian: norbaitek argazkia zure itxurak egiteko erabil lezake."
+        },
+        {
+          "q": "Norbaitek hostalaren izenean deitu dit",
+          "a": "Ez eman daturik eta ez ordaindu telefonoz. Eskegi eta deitu zuk guri."
+        }
+      ],
+      "helpNote": "Espainian, 017 telefonora ere dei dezakezu doan, INCIBE erakundearen zibersegurtasuneko laguntza-lerrora, egunero 8:00etatik 23:00etara. WhatsApp bidez ere erantzuten dute, +34 900 116 117 zenbakian.",
+      "topicsTitle": "Interneten babesteko gida azkarra",
+      "topicsIntro": "Gurekin egindako erreserbarako eta beste edozeinetarako balio du. Ireki interesatzen zaizun gaia.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Mezu bat iruzurra dela erakusten duten seinaleak",
+          "items": [
+            "Presa sartzen dizu: «24 ordu dituzu» edo «erreserba galduko duzu».",
+            "Esteka baten bidez ordaintzeko, txartela egiaztatzeko edo datuak berresteko eskatzen dizu.",
+            "SMS bidez jaso berri duzun kode bat eskatzen dizu.",
+            "Beste kanal batetik jarraitzea nahi du, adibidez Booking.com-etik WhatsAppera pasatzea.",
+            "Zure erreserbaren benetako datuak ezagutzen ditu. Horrek ez du frogatzen benetakoa denik."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Nola ikusi nork bidali duen benetan email bat",
+          "items": [
+            "Mugikorrean, ukitu bidaltzailearen izena helbide osoa ikusteko.",
+            "Ordenagailuan, egin klik izenean edo ondoan duen gezian.",
+            "Irakurri helbidea {'@'} ikurretik amaieraraino. Hor egon ohi dira tranpak.",
+            "Helbideak zuzena dirudien arren mezua arraroa bada, galdetu hala ere."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Nola egiaztatu esteka bat ireki aurretik",
+          "items": [
+            "Ordenagailuan, jarri sagua estekaren gainean klik egin gabe eta begiratu agertzen den helbidea.",
+            "Mugikorrean, eduki hatza estekaren gainean sakatuta, esteka ireki aurretik helbidea ikusteko.",
+            "Nabigatzailearen giltzarrapoak konexioa zifratuta dagoela baino ez du adierazten. Webgune faltsu batek ere izan dezake.",
+            "Ez fidatu esteka laburtuez, ezta ordainketa-orri batera eramaten duten QR kodeez ere.",
+            "Seguruena esteka ez erabiltzea da: idatzi zuk helbidea edo ireki aplikazio ofiziala."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Txartelarekin ordaindu, sustorik gabe",
+          "items": [
+            "Bankuaren aplikazioan ordainketa bat onartu aurretik, irakurri zenbatekoa eta saltokiaren izena.",
+            "Bankuaren kode batek eragiketa bat baimentzeko balio du. Ez eman inori, ezta bankutik deitzen duela dioenari ere.",
+            "Zure bankuak txartel birtualak edo mugadunak eskaintzen baditu, erabili horiek Internetez erosteko.",
+            "Aktibatu mugimenduen abisuak, edozein kargu berehala jakiteko."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Zure agiriaren argazkia zaindu",
+          "items": [
+            "Check-ina egiteko, igo argazkia guest.chekin.com webgunera bakarrik, edo erakutsi agiria harreran.",
+            "Ez bidali WhatsAppez edo emailez.",
+            "Ez baduzu check-ina online egin nahi, zurekin egingo dugu iristean."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Zure emaila eta kontuak babestu",
+          "items": [
+            "Erabili pasahitz desberdin bat leku bakoitzean. Pasahitz-kudeatzaile batek gogoratzen laguntzen dizu.",
+            "Aktibatu bi urratseko egiaztapena, batez ere zure emailean eta erreserbak egiten dituzun webguneetan.",
+            "Zure emaila da garrantzitsuena: bertan sartzen denak zure erreserbak ikus ditzake eta beste pasahitz batzuk aldatu.",
+            "Begiratu noizean behin konektatutako gailuak, eta itxi saioa ezagutzen ez dituzunetan."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Bidaiatzean wifi sare bat erabili",
+          "items": [
+            "Egiaztatu sarearen izena langileekin konektatu aurretik. Hostalean, galdetu guri.",
+            "Wifi sare batek txartela edo zure emailaren pasahitza eskatzen badizu, deskonektatu.",
+            "Zure bankuan sartzeko, hobe duzu mugikorreko datuak erabiltzea.",
+            "Eduki eguneratuta telefonoa eta nabigatzailea."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Deiak, SMSak eta WhatsApp",
+          "items": [
+            "Pantailan ikusten duzun zenbakia faltsutu daiteke. Zalantzarik baduzu, eskegi eta deitu zuk zenbaki ofizialera.",
+            "Ez partekatu inoiz WhatsAppen egiaztapen-kodea: harekin kontua ken diezazukete.",
+            "Ez instalatu urruneko kontroleko programarik norbaitek telefonoz eskatzen dizulako.",
+            "WhatsAppeko profil baten argazkia eta izena edonork kopia ditzake."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Dagoeneko iruzurrean erori bazara: zer egin eta zein ordenatan",
+          "items": [
+            "Deitu zure bankura, blokeatu txartela eta erreklamatu ezagutzen ez dituzun karguak.",
+            "Aldatu eragindako pasahitzak konfiantzazko gailu batetik.",
+            "Gorde dena: emailak, mezuak, zenbakiak, estekak eta ordainagiriak. Ez ezabatu ezer.",
+            "Jarri salaketa Polizia Nazionalean edo Guardia Zibilean, froga horiekin.",
+            "Jakinarazi iezaguzu, egiaztatu eta beste gonbidatu batzuk ohartarazi ahal izateko."
+          ]
+        }
+      ],
+      "reportTitle": "Jakinarazi iezaguzu emailez, benetan eskertzen dizugu",
+      "reportBody": "Idatzi iezaguzu hostalsol{'@'}outlook.com helbidera, ahal dituzun xehetasun guztiekin. Abisu bakoitzak beste gonbidatu batzuk babesten laguntzen digu.",
+      "reportBtn": "Bidali abisua emailez",
+      "reportSubject": "Mezu susmagarri baten abisua",
+      "reportSteps": [
+        "Email bat bada, birbidali iezaguzu pantaila-argazkia egin beharrean. Onena «Birbidali eranskin gisa» da, nondik atera den adierazten duten datuak gordetzen dituelako. Aukera hori aurkitzen ez baduzu, birbidali ohiko moduan.",
+        "SMS bat, WhatsApp bat edo dei bat bada, bidali iezazkiguzu emailez zenbaki osoa, testua eta pantaila-argazki bat, baldin baduzu.",
+        "Esaguzu zein egunetan eta zer ordutan jaso zenuen, zein helbide edo zenbakitatik eta non egin zenuen erreserba.",
+        "Esaguzu estekaren bat sakatu, fitxategi bat ireki, datuak idatzi edo zerbait ordaindu zenuen ala ez.",
+        "Ez bidali zure txartelaren zenbakia, pasahitzak edo kodeak."
+      ],
+      "reportDoubt": "Ez dakizu gurea den? Galdetu iezaguzu ezer egin aurretik, emailez, telefonoz edo WhatsAppez. Azkenean ezer ez bada ere, nahiago dugu zuk galdetzea.",
+      "reportMail": [
+        "Kaixo:",
+        "Mezu susmagarri bat jaso dut. Hauek dira xehetasunak:",
+        "- Data eta ordua:",
+        "- Zein helbide edo zenbakitatik iritsi zen:",
+        "- Non egin nuen erreserba (zuen webgunean, Booking.com, Expedia...):",
+        "- Zer eskatzen zidan:",
+        "- Esteka bat sakatu, fitxategi bat ireki, datuak idatzi edo ordaindu nuen ala ez:",
+        "Jatorrizko mezua erantsi edo birbidaltzen dut."
+      ]
     }
   },
   "common": {

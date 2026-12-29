@@ -8,17 +8,16 @@ const withFaqDetails = !process.argv.includes('--no-faq-details')
 const site = 'https://hostalsolzamora.com'
 const locales = readdirSync('i18n/locales').map(f => f.replace('.json', ''))
 const everywhere = ['', 'faq', 'galeria', 'reserva', 'parking', 'checkin', 'sobre-nosotros', 'contacto',
-  'terminos-y-condiciones', 'politica-de-cookies-ue']
-const spanishAndEnglish = ['seguridad', 'semana-santa-zamora', 'peregrinos-via-de-la-plata-zamora']
+  'seguridad', 'terminos-y-condiciones', 'politica-de-cookies-ue']
+const spanishAndEnglish = ['semana-santa-zamora', 'peregrinos-via-de-la-plata-zamora']
 
 const errors = []
 const file = path => join(root, decodeURI(path))
 const attr = (html, re) => html.match(re)?.[1]
 
-const sitemap = ['es-ES', 'en-GB'].map((l) => {
-  const p = file(`__sitemap__/${l}.xml`)
-  return existsSync(p) ? readFileSync(p, 'utf8') : ''
-}).join('')
+const sitemap = existsSync(file('__sitemap__'))
+  ? readdirSync(file('__sitemap__')).filter(f => f.endsWith('.xml')).map(f => readFileSync(file(`__sitemap__/${f}`), 'utf8')).join('')
+  : ''
 
 let pages = 0
 const links = new Map() // internal link -> first page that has it
@@ -57,9 +56,11 @@ for (const [href, from] of links) {
   if (!existsSync(join(target, 'index.html')) && !(existsSync(target) && statSync(target).isFile())) errors.push(`/${from} links to a missing page: ${href}`)
 }
 
-for (const page of spanishAndEnglish) {
-  for (const prefix of ['', '/en']) {
-    if (!sitemap.includes(`${site}${prefix}/${page}<`)) errors.push(`${prefix}/${page}: not in the sitemap`)
+for (const locale of locales) {
+  const prefix = locale === 'es' ? '' : `/${locale}`
+  const pages = ['es', 'en'].includes(locale) ? ['seguridad', ...spanishAndEnglish] : ['seguridad']
+  for (const page of pages) {
+    if (!sitemap.includes(`<loc>${site}${prefix}/${page}<`)) errors.push(`${prefix}/${page}: not in the sitemap`)
   }
 }
 for (const f of ['404.html', 'robots.txt', 'llms.txt', 'sitemap_index.xml']) {

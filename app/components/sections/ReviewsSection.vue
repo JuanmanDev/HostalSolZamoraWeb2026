@@ -58,7 +58,7 @@
         <span class="reviews__platform-name">Expedia</span>
       </a>
       <a href="https://maps.google.com/maps?cid=2829160904761521734" target="_blank" rel="noopener noreferrer" class="reviews__platform-badge reviews__platform-badge--google">
-        <LucideIcon name="map-pin" :size="56" color="#4285f4" />
+        <NuxtPicture src="/images/icon/google.png" alt="" class="reviews__platform-logo" width="80" height="80" />
         <span class="reviews__platform-name">Google</span>
       </a>
       <a href="https://www.spanish.hostelworld.com/pwa/hosteldetails.php/Hostal-Sol/Zamora/330134" target="_blank" rel="noopener noreferrer" class="reviews__platform-badge reviews__platform-badge--hostelworld">
@@ -157,6 +157,7 @@ const itemsToShow = computed(() => {
 
 .reviews__platform-badge--booking,
 .reviews__platform-badge--expedia,
+.reviews__platform-badge--google,
 .reviews__platform-badge--hostelworld { background: none; }
 
 /* Carousel */

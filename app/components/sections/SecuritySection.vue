@@ -1,6 +1,5 @@
 <template>
-  <!-- The security page only exists in Spanish and English (defineI18nRoute) -->
-  <section v-if="available" id="security" class="security section-padding">
+  <section id="security" class="security section-padding">
     <div class="container">
       <UiSectionTag>{{ t('homeSecurity.tag') }}</UiSectionTag>
       <h2 class="security__heading">{{ t('homeSecurity.title') }}</h2>
@@ -23,10 +22,9 @@
 </template>
 
 <script setup lang="ts">
-const { t, tm, rt, locale } = useI18n()
+const { t, tm, rt } = useI18n()
 const localePath = useLocalePath()
 
-const available = computed(() => ['es', 'en'].includes(locale.value))
 const icons = ['link', 'lock', 'mail']
 const points = computed(() =>
   (tm('homeSecurity.points') as any[]).map((p: any) => ({ title: rt(p.title), text: rt(p.text) }))

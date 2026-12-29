@@ -38,7 +38,8 @@
     "contact": "Contacte",
     "about": "Sobre nosaltres",
     "search": "Cercar",
-    "searchPlaceholder": "Cerca habitacions, serveis, preguntes..."
+    "searchPlaceholder": "Cerca habitacions, serveis, preguntes...",
+    "seguridad": "Seguretat"
   },
   "hero": {
     "tag": "Centre Històric · Zamora",
@@ -193,6 +194,26 @@
     "openIn": "Obrir a",
     "guideNote": "Calle Benavente 2; si la porta és tancada, prem el 3r pis al porter automàtic i puja amb l'ascensor o per les escales.",
     "guideLinkText": "→ Instruccions completes d'arribada"
+  },
+  "homeSecurity": {
+    "tag": "Seguretat",
+    "title": "Reserva amb tranquil·litat",
+    "lead": "Hi ha estafadors que es fan passar per hotels i hostals. T'expliquem com reconèixer els nostres missatges i què fer si hi ha res que no et quadra.",
+    "points": [
+      {
+        "title": "Comprova l'adreça",
+        "text": "Reserves a direct-book.com i fas el check-in a guest.chekin.com."
+      },
+      {
+        "title": "Sense pagaments urgents",
+        "text": "No et fem córrer per pagar i, si ja ens has donat la targeta, no te la tornem a demanar."
+      },
+      {
+        "title": "En cas de dubte, pregunta'ns",
+        "text": "Reenvia el missatge a hostalsol{'@'}outlook.com o truca'ns abans de fer res."
+      }
+    ],
+    "cta": "Veure la guia de seguretat"
   },
   "parking": {
     "title": "Guia d'Aparcament",
@@ -1065,7 +1086,7 @@
       },
       {
         "q": "He rebut un missatge que em demana verificar o pagar la reserva amb un enllaç. És vostre?",
-        "a": "No. Hi ha una onada de missatges falsos, sobretot per WhatsApp, que es fan passar per allotjaments i plataformes de reserva. Diuen que has de verificar la reserva o pagar amb urgència mitjançant un enllaç, o que l'habitació s'alliberarà si no ho fas en 24 hores. És una estafa: no premis l'enllaç ni escriguis les dades de la teva targeta. Mai no et demanarem un pagament per WhatsApp, i la teva reserva mai no es cancel·larà per no fer un pagament urgent. L'únic pagament que et podríem demanar es fa exclusivament a través de guest.chekin.com. Si reps un d'aquests missatges, envia'ns una captura amb el número i el text per WhatsApp al +34 639 980 253 o per email a hostalsol{'@'}outlook.com, i avisa també Booking.com si hi vas reservar.",
+        "a": "No. Hi ha una onada de missatges falsos, sobretot per WhatsApp, que es fan passar per allotjaments i plataformes de reserva. Diuen que has de verificar la reserva o pagar amb urgència mitjançant un enllaç, o que l'habitació s'alliberarà si no ho fas en 24 hores. És una estafa: no premis l'enllaç ni escriguis les dades de la teva targeta. Mai no et demanarem un pagament per WhatsApp, i la teva reserva mai no es cancel·larà per no fer un pagament urgent. Només et podríem demanar la targeta si la reserva està sense pagar i, quan ja la tenim, no la tornem a demanar. Si algú et demana un pagament, truca'ns al +34 980 533 152 abans de fer-lo. Si reps un d'aquests missatges, reenvia'ns-el per email a hostalsol{'@'}outlook.com amb el número, el text i tots els detalls que puguis, i avisa també Booking.com si hi vas reservar.",
         "tags": [
           "estafa",
           "frau",
@@ -1080,14 +1101,14 @@
         ],
         "links": [
           {
-            "label": "Enviar captura per WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Enviar email",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Escriure per WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1670,6 +1691,270 @@
       "fSent": "Gràcies! El teu missatge ha estat preparat al client de correu. Si no s'ha obert — escriu-nos directament: hostalsol{'@'}outlook.com.",
       "parkingNote": "Si la teva pregunta és sobre aparcament, hem preparat una guia completa amb totes les opcions properes:",
       "parkingLink": "Guia d'aparcament →"
+    },
+    "seguridad": {
+      "title": "Seguretat: com reconèixer un missatge nostre",
+      "description": "Què t'enviarà Hostal Sol i què no et demanarà mai, els nostres telèfons i adreces oficials, i què fer si reps un missatge sospitós.",
+      "tag": "Seguretat",
+      "heading": "Com saber si un missatge és nostre",
+      "lead": "Hi ha estafadors que es fan passar per allotjaments i de vegades coneixen dades reals d'una reserva. Aquí tens què pots esperar de nosaltres, què no et demanarem mai i què has de fer en cada cas.",
+      "ruleTitle": "En cas de dubte, atura't i truca'ns tu",
+      "ruleBody": "No responguis ni premis cap enllaç. Contacta amb nosaltres amb les dades d'aquesta pàgina, encara que el missatge sàpiga el teu nom, les teves dates o l'import de la teva reserva.",
+      "call": "Trucar a l'hostal",
+      "whatsapp": "Escriure per WhatsApp",
+      "officialTitle": "Els nostres contactes oficials",
+      "officialNote": "De vegades truquem amb número ocult. Si et passa i no ho tens clar, no donis cap dada: penja i truca'ns tu al número oficial. No ens molesta gens.",
+      "phoneLabel": "Telèfon",
+      "waLabel": "WhatsApp",
+      "emailLabel": "Correu",
+      "webLabel": "Web",
+      "yesTitle": "El que sí que pots rebre",
+      "yes": [
+        "La confirmació de la teva reserva, just després de fer-la.",
+        "Una invitació de Chekin per fer el check-in en línia, amb les dades que exigeix la llei.",
+        "Informació sobre la teva arribada, l'aparcament o la teva estada, o la resposta a alguna cosa que ens hagis preguntat.",
+        "La teva factura, si l'has demanada."
+      ],
+      "noTitle": "El que no et demanarem mai",
+      "no": [
+        "Una altra vegada les dades de la teva targeta, si ja has pagat o ja ens l'has donada per pagar la reserva.",
+        "Que tornis a pagar o a confirmar des d'un enllaç una reserva ja confirmada.",
+        "Codis del teu banc, contrasenyes o codis que t'arribin per SMS.",
+        "Que actuïs en pocs minuts per no perdre la reserva.",
+        "Que instal·lis un programa o una aplicació per gestionar la teva reserva."
+      ],
+      "payNote": "Gairebé totes les reserves es fan al nostre web o en plataformes com Booking.com, i és allà on poses la targeta. Nosaltres només te la podríem demanar si la reserva està sense pagar, cosa molt poc freqüent, i quan ja la tenim no la tornem a demanar. En casos puntuals també acordem una transferència bancària. Abans de donar la targeta, fer una transferència o pagar amb un enllaç, encara que sembli de Chekin, truca'ns al número oficial i confirma amb nosaltres l'import i el compte.",
+      "servicesTitle": "Serveis que fem servir: comprova sempre l'adreça",
+      "servicesIntro": "Aquests són els programes amb què treballem i que et pots trobar com a hoste. Abans d'escriure res, mira l'adreça completa a la barra del navegador.",
+      "services": [
+        {
+          "name": "Motor de reserves",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "Aquí reserves i pagues quan reserves directament amb nosaltres. La segona adreça et porta a la primera, així que veuràs direct-book.com. Si reserves sense sortir de la nostra pàgina d'inici, a la barra continuaràs veient hostalsolzamora.com."
+        },
+        {
+          "name": "Little Hotelier, de SiteMinder",
+          "urls": [],
+          "desc": "El programa amb què portem el calendari i les reserves. El motor de reserves és seu, i per això pots veure els noms Little Hotelier, SiteMinder o The Booking Button. No has de crear cap compte ni entrar-hi."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Check-in en línia. És normal que et demani les dades i una foto del document d'identitat. Si et demana un pagament, truca'ns abans de fer-lo."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "El programa amb què gestionem reserves i factures. Si reps un enllaç d'aquest servei, confirma'l amb nosaltres per telèfon o WhatsApp abans d'escriure cap dada."
+        },
+        {
+          "name": "Booking.com o Expedia",
+          "urls": [],
+          "desc": "Si vas reservar en una d'aquestes plataformes, entra tu a la seva aplicació o al seu web i mira-hi els missatges. No facis servir enllaços que t'arribin per una altra banda."
+        }
+      ],
+      "servicesFail": "Un enllaç falla, no carrega o et sembla estrany? Avisa'ns. Si no pots fer el check-in en línia, el fem amb tu quan arribis.",
+      "fakeTitle": "Desconfia dels correus i enllaços semblants",
+      "fakeIntro": "El nostre únic correu és hostalsol{'@'}outlook.com. Les confirmacions i el check-in et poden arribar des dels serveis de dalt. Qualsevol altra adreça que faci servir el nostre nom no és nostra, per molt que s'hi assembli.",
+      "fakeCaption": "Exemples d'adreces falses",
+      "fakeReal": "La bona",
+      "fakeFake": "Una imitació",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "En un enllaç, el que compta és el final del que hi ha abans de la primera barra (/). En els exemples falsos, el web real és sempre example.com.",
+        "Busca lletres canviades: un zero en lloc d'una o, una i majúscula en lloc d'una ela, o un guionet de més.",
+        "El nom que apareix com a remitent, «Hostal Sol Zamora», el pot posar qualsevol.",
+        "Ni tan sols l'adreça correcta és una garantia, perquè també es pot falsificar. Si el missatge et demana diners o contrasenyes, o et dona pressa, truca'ns."
+      ],
+      "dataTitle": "Què fem amb les teves dades",
+      "dataIntro": "Cada servei rep unes dades diferents, segons per a què serveix.",
+      "data": [
+        {
+          "name": "Quan reserves",
+          "desc": "Nom, telèfon, correu, adreça postal i dades de pagament. Les escrius al motor de reserves de Little Hotelier, no en un formulari nostre. Si reserves a Booking.com o Expedia, les recull aquesta plataforma i ens passa les de la teva reserva."
+        },
+        {
+          "name": "Quan fas el check-in",
+          "desc": "Les dades del teu document d'identitat i les que exigeix el Reial Decret 933/2021. Es recullen amb Chekin, o a la recepció, i estem obligats a comunicar-les a les autoritats."
+        },
+        {
+          "name": "Quan demanes una factura",
+          "desc": "Nom o raó social, NIF o CIF i adreça fiscal. Les fem servir per emetre-la amb els nostres programes de gestió, Little Hotelier i Hotelier Tools."
+        },
+        {
+          "name": "Quan ens escrius",
+          "desc": "El teu missatge arriba al nostre correu d'Outlook o a WhatsApp. No ens enviïs per aquests mitjans la targeta, les contrasenyes ni fotos del teu document."
+        }
+      ],
+      "dataRights": "Pots demanar-nos veure, corregir o esborrar les teves dades escrivint a hostalsol{'@'}outlook.com. Algunes les hem de conservar perquè ho exigeix la llei. Si creus que no les tractem bé, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es).",
+      "casesTitle": "Què fer en cada cas",
+      "cases": [
+        {
+          "q": "He rebut un missatge sospitós",
+          "a": "No premis res, no responguis i no l'esborris. Reenvia'ns-el per correu a hostalsol{'@'}outlook.com, millor que una captura. Més avall t'expliquem com fer-ho. Si tens dubtes, truca'ns."
+        },
+        {
+          "q": "He premut l'enllaç, però no he escrit res",
+          "a": "Tanca la pàgina i no baixis res. Si s'ha baixat algun fitxer, no l'obris i passa l'antivirus."
+        },
+        {
+          "q": "He posat les dades de la targeta o un codi del banc",
+          "a": "Truca ara mateix al teu banc, al número que apareix a la targeta. Demana que la bloquegin i revisa els moviments. Després, guarda el missatge i denuncia-ho a la policia."
+        },
+        {
+          "q": "He escrit una contrasenya",
+          "a": "Canvia-la ara mateix, també a la resta de llocs on facis servir la mateixa, i activa la verificació en dos passos."
+        },
+        {
+          "q": "He enviat una foto del meu document",
+          "a": "Avisa'ns per comprovar si l'enllaç era el nostre. Si no ho era, denuncia-ho a la policia: podrien fer-la servir per suplantar-te."
+        },
+        {
+          "q": "M'ha trucat algú en nom de l'hostal",
+          "a": "No donis dades ni paguis per telèfon. Penja i truca'ns tu."
+        }
+      ],
+      "helpNote": "A Espanya també pots trucar gratis al 017, la línia d'ajuda en ciberseguretat d'INCIBE, cada dia de 8:00 a 23:00. També atenen per WhatsApp al +34 900 116 117.",
+      "topicsTitle": "Guia ràpida per protegir-te a internet",
+      "topicsIntro": "Serveix per a la reserva amb nosaltres i per a qualsevol altra. Obre el tema que t'interessi.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Senyals que un missatge és una estafa",
+          "items": [
+            "Et dona pressa: «tens 24 hores» o «perdràs la reserva».",
+            "Et demana pagar, verificar la targeta o confirmar dades des d'un enllaç.",
+            "Et demana un codi que acabes de rebre per SMS.",
+            "Vol que continuïs per un altre canal, per exemple passar de Booking.com a WhatsApp.",
+            "Sap dades reals de la teva reserva. Això no demostra que sigui autèntic."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Com veure qui envia de debò un correu",
+          "items": [
+            "Al mòbil, toca el nom del remitent per veure l'adreça completa.",
+            "A l'ordinador, fes clic al nom o a la fletxa que hi ha al costat.",
+            "Llegeix l'adreça des del símbol {'@'} fins al final. És aquí on acostuma a haver-hi els paranys.",
+            "Si l'adreça sembla bona però el missatge és estrany, pregunta igualment."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Com comprovar un enllaç abans d'obrir-lo",
+          "items": [
+            "A l'ordinador, passa el ratolí per sobre sense fer clic i mira l'adreça que apareix.",
+            "Al mòbil, mantén el dit sobre l'enllaç per veure-la abans d'obrir-lo.",
+            "El cadenat del navegador només indica que la connexió va xifrada. Un web fals també en pot tenir.",
+            "Desconfia dels enllaços escurçats i dels codis QR que porten a una pàgina de pagament.",
+            "El més segur és no fer servir l'enllaç: escriu tu l'adreça o obre l'aplicació oficial."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Pagar amb targeta sense ensurts",
+          "items": [
+            "Abans d'aprovar un pagament a l'aplicació del banc, llegeix l'import i el nom del comerç.",
+            "Un codi del banc serveix per autoritzar una operació. No el donis a ningú, tampoc a qui digui que truca del banc.",
+            "Si el teu banc ofereix targetes virtuals o amb límit, fes-les servir per comprar per internet.",
+            "Activa els avisos de moviments per assabentar-te a l'instant de qualsevol càrrec."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Protegir la foto del teu document",
+          "items": [
+            "Per al check-in, puja-la només a guest.chekin.com o ensenya el document a la recepció.",
+            "No l'enviïs per WhatsApp ni per correu.",
+            "Si no vols fer el check-in en línia, el fem amb tu quan arribis."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Protegir el teu correu i els teus comptes",
+          "items": [
+            "Fes servir una contrasenya diferent a cada lloc. Un gestor de contrasenyes t'ajuda a recordar-les.",
+            "Activa la verificació en dos passos, sobretot al correu i als webs on reserves.",
+            "El teu correu és el més important: qui hi entra pot veure les teves reserves i canviar altres contrasenyes.",
+            "Revisa de tant en tant els dispositius connectats i tanca la sessió dels que no reconeguis."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Fer servir una xarxa wifi quan viatges",
+          "items": [
+            "Confirma el nom de la xarxa amb el personal abans de connectar-te. A l'hostal, pregunta'ns.",
+            "Si una xarxa wifi et demana la targeta o la contrasenya del correu, desconnecta't.",
+            "Per entrar al teu banc, és millor que facis servir les dades del mòbil.",
+            "Mantén actualitzats el telèfon i el navegador."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Trucades, SMS i WhatsApp",
+          "items": [
+            "El número que veus a la pantalla es pot falsificar. Si dubtes, penja i truca tu al número oficial.",
+            "No comparteixis mai el codi de verificació de WhatsApp: amb aquest codi et poden prendre el compte.",
+            "No instal·lis programes de control remot perquè t'ho demani algú per telèfon.",
+            "La foto i el nom d'un perfil de WhatsApp els pot copiar qualsevol."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Si ja hi has caigut: què fer i en quin ordre",
+          "items": [
+            "Truca al teu banc, bloqueja la targeta i reclama els càrrecs que no reconeguis.",
+            "Canvia les contrasenyes afectades des d'un dispositiu de confiança.",
+            "Guarda-ho tot: correus, missatges, números, enllaços i justificants. No esborris res.",
+            "Denuncia-ho a la Policia Nacional o a la Guàrdia Civil amb aquestes proves.",
+            "Avisa'ns perquè ho puguem comprovar i alertar altres hostes."
+          ]
+        }
+      ],
+      "reportTitle": "Avisa'ns per correu, t'ho agraïm de debò",
+      "reportBody": "Escriu-nos a hostalsol{'@'}outlook.com amb tots els detalls que puguis. Cada avís ens ajuda a protegir altres hostes.",
+      "reportBtn": "Enviar un avís per correu",
+      "reportSubject": "Avís de missatge sospitós",
+      "reportSteps": [
+        "Si és un correu, reenvia'ns-el en lloc de fer una captura. El millor és «Reenvia com a fitxer adjunt», perquè conserva les dades que indiquen d'on va sortir. Si no trobes aquesta opció, reenvia'l de la manera normal.",
+        "Si és un SMS, un WhatsApp o una trucada, envia'ns per correu el número complet, el text i una captura si la tens.",
+        "Explica'ns quin dia i a quina hora el vas rebre, des de quina adreça o número i on vas fer la reserva.",
+        "Digues-nos si vas prémer algun enllaç, vas obrir un fitxer, vas escriure dades o vas pagar alguna cosa.",
+        "No ens enviïs el número de la targeta, contrasenyes ni codis."
+      ],
+      "reportDoubt": "No saps si és nostre? Pregunta'ns abans de fer res, per correu, telèfon o WhatsApp. Encara que al final no sigui res, preferim que preguntis.",
+      "reportMail": [
+        "Hola,",
+        "He rebut un missatge sospitós. Aquests són els detalls:",
+        "- Data i hora:",
+        "- Adreça o número des d'on va arribar:",
+        "- On vaig fer la reserva (el vostre web, Booking.com, Expedia...):",
+        "- Què em demanava:",
+        "- Si vaig prémer un enllaç, obrir un fitxer, escriure dades o pagar:",
+        "Adjunto o reenvio el missatge original."
+      ]
     }
   },
   "common": {

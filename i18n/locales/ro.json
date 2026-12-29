@@ -38,7 +38,8 @@
     "contact": "Contact",
     "about": "Despre noi",
     "search": "Căutare",
-    "searchPlaceholder": "Caută camere, servicii, întrebări..."
+    "searchPlaceholder": "Caută camere, servicii, întrebări...",
+    "seguridad": "Siguranță"
   },
   "hero": {
     "tag": "Centru istoric · Zamora",
@@ -193,6 +194,26 @@
     "openIn": "Deschide în",
     "guideNote": "Calle Benavente 2; dacă ușa nu este deschisă, apasă soneria la etajul 3 și urcă cu liftul sau pe scări.",
     "guideLinkText": "→ Ghid complet de sosire"
+  },
+  "homeSecurity": {
+    "tag": "Siguranță",
+    "title": "Rezervă fără griji",
+    "lead": "Există escroci care se dau drept hoteluri și alte unități de cazare. Îți spunem cum să recunoști mesajele noastre și ce să faci dacă ceva nu ți se pare în regulă.",
+    "points": [
+      {
+        "title": "Verifică adresa",
+        "text": "Rezervi pe direct-book.com și faci check-in pe guest.chekin.com."
+      },
+      {
+        "title": "Fără plăți urgente",
+        "text": "Nu te grăbim să plătești, iar dacă ne-ai dat deja cardul, nu ți-l cerem din nou."
+      },
+      {
+        "title": "Dacă ai dubii, întreabă-ne",
+        "text": "Redirecționează mesajul la hostalsol{'@'}outlook.com sau sună-ne înainte de a face orice."
+      }
+    ],
+    "cta": "Vezi ghidul de siguranță"
   },
   "parking": {
     "title": "Ghid de parcare",
@@ -1076,7 +1097,7 @@
       },
       {
         "q": "Am primit un mesaj care îmi cere să îmi verific sau să îmi plătesc rezervarea printr-un link. Este de la voi?",
-        "a": "Nu. Circulă un val de mesaje false, mai ales pe WhatsApp, care se dau drept unități de cazare și platforme de rezervare. Acestea spun că trebuie să îți verifici rezervarea sau să plătești urgent printr-un link, ori că, dacă nu faci asta în 24 de ore, camera va fi eliberată. Este o înșelătorie: nu apăsa pe link și nu introduce datele cardului tău. Nu îți vom cere niciodată o plată prin WhatsApp, iar rezervarea ta nu va fi anulată niciodată pentru că nu ai făcut o plată urgentă. Singura plată pe care ți-am putea-o cere se face exclusiv prin guest.chekin.com. Dacă primești un astfel de mesaj, trimite-ne o captură de ecran cu numărul și textul pe WhatsApp la +34 639 980 253 sau pe email la hostalsol{'@'}outlook.com și anunță și Booking.com dacă ai rezervat acolo.",
+        "a": "Nu. Circulă un val de mesaje false, mai ales pe WhatsApp, care se dau drept unități de cazare și platforme de rezervare. Acestea spun că trebuie să îți verifici rezervarea sau să plătești urgent printr-un link, ori că, dacă nu faci asta în 24 de ore, camera va fi eliberată. Este o înșelătorie: nu apăsa pe link și nu introduce datele cardului tău. Nu îți vom cere niciodată o plată prin WhatsApp, iar rezervarea ta nu va fi anulată niciodată pentru că nu ai făcut o plată urgentă. Ți-am putea cere cardul doar dacă rezervarea nu este plătită, iar după ce îl avem nu îl cerem din nou. Dacă cineva îți cere o plată, sună-ne la +34 980 533 152 înainte de a o face. Dacă primești un astfel de mesaj, redirecționează-ni-l prin email la hostalsol{'@'}outlook.com cu numărul, textul și cât mai multe detalii și anunță și Booking.com dacă ai rezervat acolo.",
         "tags": [
           "înșelătorie",
           "fraudă",
@@ -1092,14 +1113,14 @@
         ],
         "links": [
           {
-            "label": "Trimite captura pe WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Trimite email",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Scrie-ne pe WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1684,6 +1705,270 @@
       "fSent": "Mulțumim! Mesajul tău a fost pregătit în clientul tău de email. Dacă nu se deschide, scrie-ne direct la hostalsol{'@'}outlook.com.",
       "parkingNote": "Dacă întrebarea ta este despre parcare, am pregătit un ghid complet cu toate opțiunile din apropiere:",
       "parkingLink": "Vezi ghidul de parcare →"
+    },
+    "seguridad": {
+      "title": "Siguranță: cum recunoști un mesaj de la noi",
+      "description": "Ce îți va trimite Hostal Sol și ce nu îți va cere niciodată, datele noastre oficiale de contact și ce să faci dacă primești un mesaj suspect.",
+      "tag": "Siguranță",
+      "heading": "Cum știi dacă un mesaj este de la noi",
+      "lead": "Există escroci care se dau drept unități de cazare și uneori cunosc date reale despre o rezervare. Aici afli la ce te poți aștepta din partea noastră, ce nu îți vom cere niciodată și ce să faci în fiecare caz.",
+      "ruleTitle": "Dacă ai dubii, oprește-te și sună-ne tu",
+      "ruleBody": "Nu răspunde și nu apăsa pe linkuri. Contactează-ne folosind datele de pe această pagină, chiar dacă mesajul îți cunoaște numele, datele sejurului sau suma rezervării.",
+      "call": "Sună la hostal",
+      "whatsapp": "Scrie-ne pe WhatsApp",
+      "officialTitle": "Datele noastre oficiale de contact",
+      "officialNote": "Uneori sunăm cu număr ascuns. Dacă ți se întâmplă și ai dubii, nu da nicio informație: închide și sună-ne tu la numărul oficial. Nu ne deranjează deloc.",
+      "phoneLabel": "Telefon",
+      "waLabel": "WhatsApp",
+      "emailLabel": "Email",
+      "webLabel": "Site web",
+      "yesTitle": "Ce poți primi de la noi",
+      "yes": [
+        "Confirmarea rezervării tale, imediat după ce ai făcut-o.",
+        "O invitație de la Chekin pentru a face check-in online, cu datele cerute de lege.",
+        "Informații despre sosire, parcare sau șederea ta ori răspunsul la ceva ce ne-ai întrebat.",
+        "Factura ta, dacă ai cerut-o."
+      ],
+      "noTitle": "Ce nu îți vom cere niciodată",
+      "no": [
+        "Din nou datele cardului, dacă ai plătit deja sau dacă ni l-ai dat deja pentru a plăti rezervarea.",
+        "Să plătești sau să confirmi din nou, printr-un link, o rezervare deja confirmată.",
+        "Coduri de la banca ta, parole sau coduri pe care le primești prin SMS.",
+        "Să acționezi în câteva minute ca să nu pierzi rezervarea.",
+        "Să instalezi un program sau o aplicație pentru a-ți gestiona rezervarea."
+      ],
+      "payNote": "Aproape toate rezervările se fac pe site-ul nostru sau pe platforme precum Booking.com, iar acolo introduci cardul. Noi ți l-am putea cere doar dacă rezervarea nu este plătită, ceea ce se întâmplă foarte rar, iar după ce îl avem nu îl cerem din nou. În cazuri izolate, stabilim de comun acord și un transfer bancar. Înainte de a-ți da cardul, de a face un transfer sau de a plăti printr-un link, chiar dacă pare de la Chekin, sună-ne la numărul oficial și confirmă cu noi suma și contul bancar.",
+      "servicesTitle": "Serviciile pe care le folosim: verifică întotdeauna adresa",
+      "servicesIntro": "Acestea sunt serviciile cu care lucrăm și pe care le poți întâlni ca oaspete. Înainte de a scrie ceva, uită-te la adresa completă din bara browserului.",
+      "services": [
+        {
+          "name": "Motor de rezervare",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "Aici rezervi și plătești atunci când rezervi direct la noi. A doua adresă te duce la prima, așa că vei vedea direct-book.com. Dacă rezervi fără să ieși de pe pagina noastră principală, în bară vei vedea în continuare hostalsolzamora.com."
+        },
+        {
+          "name": "Little Hotelier, de la SiteMinder",
+          "urls": [],
+          "desc": "Programul cu care ținem calendarul și rezervările. Motorul de rezervare este al lor, de aceea poți vedea numele Little Hotelier, SiteMinder sau The Booking Button. Nu trebuie să creezi niciun cont și nici să te conectezi la el."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Check-in online. Este normal să îți ceară datele și o fotografie a documentului de identitate. Dacă îți cere o plată, sună-ne înainte de a plăti."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "Programul cu care gestionăm rezervările și facturile. Dacă primești un link de la acest serviciu, verifică împreună cu noi, prin telefon sau pe WhatsApp, înainte de a introduce orice informație."
+        },
+        {
+          "name": "Booking.com sau Expedia",
+          "urls": [],
+          "desc": "Dacă ai rezervat pe una dintre aceste platforme, deschide tu aplicația sau site-ul ei și citește mesajele acolo. Nu folosi linkuri care îți ajung pe altă cale."
+        }
+      ],
+      "servicesFail": "Un link nu funcționează, nu se încarcă sau ți se pare ciudat? Anunță-ne. Dacă nu poți face check-in online, îl facem împreună cu tine la sosire.",
+      "fakeTitle": "Ferește-te de emailurile și linkurile asemănătoare",
+      "fakeIntro": "Singura noastră adresă de email este hostalsol{'@'}outlook.com. Confirmările și check-in-ul îți pot veni de la serviciile de mai sus. Orice altă adresă care ne folosește numele nu este a noastră, oricât de mult ar semăna.",
+      "fakeCaption": "Exemple de adrese false",
+      "fakeReal": "Cea adevărată",
+      "fakeFake": "O imitație",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "Într-un link contează finalul părții dinaintea primei bare oblice (/). În exemplele de adrese false, site-ul real este întotdeauna example.com.",
+        "Caută caractere schimbate: un zero în loc de o, un i mare în loc de l sau o cratimă în plus.",
+        "Numele care apare ca expeditor, „Hostal Sol Zamora”, poate fi pus de oricine.",
+        "Nici măcar adresa corectă nu este o garanție, pentru că și ea poate fi falsificată. Dacă mesajul îți cere bani sau parole ori te grăbește, sună-ne."
+      ],
+      "dataTitle": "Ce facem cu datele tale",
+      "dataIntro": "Fiecare serviciu primește date diferite, în funcție de rolul său.",
+      "data": [
+        {
+          "name": "Când rezervi",
+          "desc": "Nume, telefon, email, adresă poștală și date de plată. Le introduci în motorul de rezervare Little Hotelier, nu într-un formular al nostru. Dacă rezervi pe Booking.com sau Expedia, platforma respectivă le colectează și ni le transmite pe cele ale rezervării tale."
+        },
+        {
+          "name": "Când faci check-in",
+          "desc": "Datele din documentul tău de identitate și cele cerute de Decretul Regal spaniol 933/2021. Se colectează prin Chekin sau la recepție, iar noi suntem obligați să le comunicăm autorităților."
+        },
+        {
+          "name": "Când ceri o factură",
+          "desc": "Numele sau denumirea firmei, codul fiscal și adresa de facturare. Le folosim pentru a o emite cu programele noastre de gestiune, Little Hotelier și Hotelier Tools."
+        },
+        {
+          "name": "Când ne scrii",
+          "desc": "Mesajul tău ajunge în căsuța noastră de email Outlook sau pe WhatsApp. Nu ne trimite pe aceste căi cardul, parolele sau fotografii ale documentului tău."
+        }
+      ],
+      "dataRights": "Ne poți cere să îți vezi, să îți corectezi sau să îți ștergi datele scriind la hostalsol{'@'}outlook.com. Pe unele trebuie să le păstrăm, pentru că așa cere legea. Dacă crezi că nu le tratăm corect, poți depune o plângere la Agenția Spaniolă pentru Protecția Datelor (aepd.es).",
+      "casesTitle": "Ce să faci în fiecare caz",
+      "cases": [
+        {
+          "q": "Am primit un mesaj suspect",
+          "a": "Nu apăsa pe nimic, nu răspunde și nu îl șterge. Redirecționează-ni-l prin email la hostalsol{'@'}outlook.com, este mai bine decât o captură de ecran. Mai jos îți explicăm cum. Dacă ai dubii, sună-ne."
+        },
+        {
+          "q": "Am apăsat pe link, dar nu am scris nimic",
+          "a": "Închide pagina și nu descărca nimic. Dacă s-a descărcat vreun fișier, nu îl deschide și rulează o scanare antivirus."
+        },
+        {
+          "q": "Am introdus datele cardului sau un cod de la bancă",
+          "a": "Sună chiar acum la banca ta, la numărul care apare pe card. Cere blocarea cardului și verifică tranzacțiile. Apoi păstrează mesajul și fă o plângere la poliție."
+        },
+        {
+          "q": "Am scris o parolă",
+          "a": "Schimb-o imediat, inclusiv pe celelalte site-uri unde o folosești pe aceeași, și activează verificarea în doi pași."
+        },
+        {
+          "q": "Am trimis o fotografie a documentului meu",
+          "a": "Anunță-ne ca să verificăm dacă linkul era al nostru. Dacă nu era, fă o plângere la poliție: cineva ar putea folosi fotografia ca să se dea drept tine."
+        },
+        {
+          "q": "M-a sunat cineva în numele hostalului",
+          "a": "Nu da informații și nu plăti prin telefon. Închide și sună-ne tu."
+        }
+      ],
+      "helpNote": "În Spania poți suna gratuit și la 017, linia de asistență în securitate cibernetică a INCIBE, în fiecare zi între 8:00 și 23:00. Răspund și pe WhatsApp la +34 900 116 117.",
+      "topicsTitle": "Ghid rapid ca să te protejezi pe internet",
+      "topicsIntro": "Este util pentru rezervarea la noi și pentru oricare alta. Deschide subiectul care te interesează.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Semne că un mesaj este o înșelătorie",
+          "items": [
+            "Te grăbește: „ai 24 de ore” sau „vei pierde rezervarea”.",
+            "Îți cere să plătești, să verifici cardul sau să confirmi date printr-un link.",
+            "Îți cere un cod pe care tocmai l-ai primit prin SMS.",
+            "Vrea să continui pe alt canal, de exemplu să treci de pe Booking.com pe WhatsApp.",
+            "Cunoaște date reale despre rezervarea ta. Asta nu dovedește că este autentic."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Cum vezi cine trimite cu adevărat un email",
+          "items": [
+            "Pe telefon, atinge numele expeditorului ca să vezi adresa completă.",
+            "Pe calculator, apasă pe nume sau pe săgeata de lângă el.",
+            "Citește adresa de la {'@'} până la sfârșit. Acolo se ascund de obicei capcanele.",
+            "Dacă adresa pare corectă, dar mesajul este ciudat, întreabă oricum."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Cum verifici un link înainte de a-l deschide",
+          "items": [
+            "Pe calculator, treci cu mouse-ul peste el fără să apeși și uită-te la adresa care apare.",
+            "Pe telefon, ține degetul apăsat pe link ca să vezi adresa înainte de a-l deschide.",
+            "Lacătul din browser arată doar că există o conexiune criptată. Și un site fals îl poate avea.",
+            "Ferește-te de linkurile scurtate și de codurile QR care duc la o pagină de plată.",
+            "Cel mai sigur este să nu folosești linkul: scrie tu adresa sau deschide aplicația oficială."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Plata cu cardul fără surprize neplăcute",
+          "items": [
+            "Înainte de a aproba o plată în aplicația băncii, citește suma și numele comerciantului.",
+            "Un cod de la bancă servește la autorizarea unei operațiuni. Nu îl da nimănui, nici măcar cuiva care spune că sună de la bancă.",
+            "Dacă banca ta oferă carduri virtuale sau cu limită, folosește-le pentru cumpărături online.",
+            "Activează notificările pentru tranzacții ca să afli pe loc de orice debitare."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Ai grijă de fotografia documentului tău",
+          "items": [
+            "Pentru check-in, încarc-o doar pe guest.chekin.com sau arată documentul la recepție.",
+            "Nu o trimite pe WhatsApp sau prin email.",
+            "Dacă nu vrei să faci check-in online, îl facem împreună cu tine la sosire."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Protejează-ți emailul și conturile",
+          "items": [
+            "Folosește o parolă diferită pe fiecare site. Un manager de parole te ajută să le ții minte.",
+            "Activează verificarea în doi pași, mai ales pentru email și pentru site-urile pe care rezervi.",
+            "Emailul tău este cel mai important: cine intră în el îți poate vedea rezervările și poate schimba alte parole.",
+            "Verifică din când în când dispozitivele conectate și deconectează-le pe cele pe care nu le recunoști."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Folosirea unei rețele Wi-Fi când călătorești",
+          "items": [
+            "Verifică numele rețelei cu personalul înainte de a te conecta. La hostal, întreabă-ne pe noi.",
+            "Dacă o rețea Wi-Fi îți cere cardul sau parola de la email, deconectează-te.",
+            "Ca să intri în contul de la bancă, este mai bine să folosești datele mobile.",
+            "Ține telefonul și browserul actualizate."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Apeluri, SMS-uri și WhatsApp",
+          "items": [
+            "Numărul pe care îl vezi pe ecran poate fi falsificat. Dacă ai dubii, închide și sună tu la numărul oficial.",
+            "Nu da niciodată nimănui codul de verificare WhatsApp: cu el ți se poate fura contul.",
+            "Nu instala programe de control la distanță pentru că îți cere cineva la telefon.",
+            "Fotografia și numele unui profil de WhatsApp pot fi copiate de oricine."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Dacă ai căzut deja în capcană: ce să faci și în ce ordine",
+          "items": [
+            "Sună la banca ta, blochează cardul și contestă debitările pe care nu le recunoști.",
+            "Schimbă parolele afectate de pe un dispozitiv de încredere.",
+            "Păstrează tot: emailuri, mesaje, numere, linkuri și dovezi de plată. Nu șterge nimic.",
+            "Fă o plângere la poliție (în Spania, la Policía Nacional sau la Guardia Civil) cu aceste dovezi.",
+            "Anunță-ne ca să putem verifica și să îi avertizăm pe alți oaspeți."
+          ]
+        }
+      ],
+      "reportTitle": "Anunță-ne prin email, îți suntem cu adevărat recunoscători",
+      "reportBody": "Scrie-ne la hostalsol{'@'}outlook.com cu cât mai multe detalii. Fiecare sesizare ne ajută să protejăm alți oaspeți.",
+      "reportBtn": "Anunță-ne prin email",
+      "reportSubject": "Sesizare privind un mesaj suspect",
+      "reportSteps": [
+        "Dacă este un email, redirecționează-ni-l în loc să faci o captură de ecran. Cel mai bine este „Redirecționează ca atașament”, pentru că păstrează datele care arată de unde a plecat. Dacă nu găsești această opțiune, redirecționează-l în mod obișnuit.",
+        "Dacă este un SMS, un mesaj WhatsApp sau un apel, trimite-ne prin email numărul complet, textul și o captură de ecran, dacă ai.",
+        "Spune-ne în ce zi și la ce oră l-ai primit, de la ce adresă sau număr și unde ai făcut rezervarea.",
+        "Spune-ne dacă ai apăsat pe vreun link, ai deschis un fișier, ai introdus date sau ai plătit ceva.",
+        "Nu ne trimite numărul cardului, parole sau coduri."
+      ],
+      "reportDoubt": "Nu știi dacă este de la noi? Întreabă-ne înainte de a face orice, prin email, telefon sau WhatsApp. Chiar dacă până la urmă nu este nimic, preferăm să întrebi.",
+      "reportMail": [
+        "Bună ziua,",
+        "Am primit un mesaj suspect. Acestea sunt detaliile:",
+        "- Data și ora:",
+        "- Adresa sau numărul de la care a venit:",
+        "- Unde am făcut rezervarea (site-ul vostru, Booking.com, Expedia...):",
+        "- Ce mi se cerea:",
+        "- Dacă am apăsat pe un link, am deschis un fișier, am introdus date sau am plătit:",
+        "Atașez sau redirecționez mesajul original."
+      ]
     }
   },
   "common": {

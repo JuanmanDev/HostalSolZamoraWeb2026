@@ -38,7 +38,8 @@
     "contact": "Tiqqna",
     "about": "Fell-aneɣ",
     "search": "Anadi",
-    "searchPlaceholder": "Nadi tigmmiwin, ticreḍ, isteqsiyen..."
+    "searchPlaceholder": "Nadi tigmmiwin, ticreḍ, isteqsiyen...",
+    "seguridad": "Taɣellist"
   },
   "hero": {
     "tag": "Aɣerbaz Aqdim · Zamura",
@@ -193,6 +194,26 @@
     "openIn": "Ldi deg",
     "guideNote": "Calle Benavente 2, ma ulac win yettleffin tawwurt, ẓeɣ wudem wis 3 seg wanaw n yides, rnu s tḥaddiṭ neɣ s liftit ɣer wudem wis 3.",
     "guideLinkText": "→ Asgid Ameqqran n Tili"
+  },
+  "homeSecurity": {
+    "tag": "Taɣellist",
+    "title": "Aɣ tenzert s lehna",
+    "lead": "Llan ikellaxen i yeqqaren d hotels neɣ d hostels. Ad ak-d-nini amek ara tɛeqleḍ iznan-nneɣ d wayen ara txedmeḍ ma tcukkeḍ deg kra.",
+    "points": [
+      {
+        "title": "Senqed tansa",
+        "text": "Tettaɣeḍ tenzert deg direct-book.com u txeddmeḍ check-in deg guest.chekin.com."
+      },
+      {
+        "title": "Ulac axelleṣ s lɛejla",
+        "text": "Ur ak-neqqar ara ad txelṣeḍ s lɛejla, u ma tefkiḍ-aɣ-d yakan takaṛḍa, ur ak-tt-nessutur ara tikkelt nniḍen."
+      },
+      {
+        "title": "Ma tcukkeḍ, steqsi-yaɣ-d",
+        "text": "Azen-aɣ-d izen-nni ɣer hostalsol{'@'}outlook.com neɣ siwel-aɣ-d uqbel ad txedmeḍ kra."
+      }
+    ],
+    "cta": "Ẓer asgid n taɣellist"
   },
   "parking": {
     "title": "Asgid n Uwanag",
@@ -1029,7 +1050,7 @@
       },
       {
         "q": "Yewweḍ-iyi-d yizen i yi-d-yessutren ad sentemeɣ neɣ ad xelṣeɣ tenzert-iw s useɣwen. D kunwi?",
-        "a": "Ala. Llan waṭas n yiznan n tkerkas, ladɣa deg WhatsApp, i d-yettbanen am akken d-ttwaznen sɣur imukan n wansay neɣ tiɣerɣarin n tenzert. Qqaren ilaq ad tesnetmeḍ tenzert neɣ ad txelṣeḍ s lɛejla s useɣwen, neɣ ad tettwasefsex taɣimt ma ur t-txedmeḍ ara deg 24 saɛa. D takellext: ur sit ara ɣef useɣwen, ur ttaru ara isefka n tkaṛḍa-k. Werǧin ad ak-nessuter axelleṣ s WhatsApp, u tenzert-ik werǧin ad tettwasefsex acku ur txelṣeḍ ara s lɛejla. Axelleṣ kan i nezmer ad ak-t-nessuter yettili kan s guest.chekin.com. Ma yewweḍ-ak-d yiwen seg yiznan-a, azen-aɣ-d tugna n ugdil s wuṭṭun d uḍris s WhatsApp ɣer +34 639 980 253 neɣ s imayl ɣer hostalsol{'@'}outlook.com, u ini-as daɣen i Booking.com ma tgiḍ tenzert dinna.",
+        "a": "Ala. Llan waṭas n yiznan n tkerkas, ladɣa deg WhatsApp, i d-yettbanen am akken d-ttwaznen sɣur imukan n wansay neɣ tiɣerɣarin n tenzert. Qqaren ilaq ad tesnetmeḍ tenzert neɣ ad txelṣeḍ s lɛejla s useɣwen, neɣ ad tettwasefsex taɣimt ma ur t-txedmeḍ ara deg 24 saɛa. D takellext: ur sit ara ɣef useɣwen, ur ttaru ara isefka n tkaṛḍa-k. Werǧin ad ak-nessuter axelleṣ s WhatsApp, u tenzert-ik werǧin ad tettwasefsex acku ur txelṣeḍ ara s lɛejla. Nezmer ad ak-nessuter takaṛḍa kan ma yella tenzert mazal ur tettwaxelleṣ ara, u mi ara tt-nesɛu, ur tt-nessutur ara tikkelt nniḍen. Ma yessuter-ak-d yiwen axelleṣ, siwel-aɣ-d ɣer +34 980 533 152 uqbel ad t-txedmeḍ. Ma yewweḍ-ak-d yiwen seg yiznan-a, azen-aɣ-t-id s imayl ɣer hostalsol{'@'}outlook.com s wuṭṭun, s uḍris d wayen akk tessneḍ, u ini-as daɣen i Booking.com ma tgiḍ tenzert dinna.",
         "tags": [
           "takellext",
           "tikerkas",
@@ -1044,14 +1065,14 @@
         ],
         "links": [
           {
-            "label": "Azen Tugna n Ugdil s WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "Azen Imayl",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Aru-yaɣ-d s WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1618,6 +1639,270 @@
       "fSent": "Tanmmirt! Umayl-ik ihazze deg anagraw n imayl-ik. Ma ur yettlad ara, kteb-aɣ-d maczin ɣer hostalsol{'@'}outlook.com.",
       "parkingNote": "Ma steqsit ɣef uwanag, nesserger asgid ameqqran s akk ixiyen iqerben:",
       "parkingLink": "Ẓer Asgid Uwanag →"
+    },
+    "seguridad": {
+      "title": "Taɣellist: amek ara tɛeqleḍ iznan-nneɣ",
+      "description": "Ayen i ak-d-ittazen Hostal Sol, ayen werǧin ad ak-t-yessuter, uṭṭunen d tansiwin-nneɣ officiels, d wayen ara txedmeḍ ma tcukkeḍ deg yizen.",
+      "tag": "Taɣellist",
+      "heading": "Amek ara teẓreḍ ma yusa-d yizen sɣur-neɣ",
+      "lead": "Llan ikellaxen i yeqqaren d hotels neɣ d hostels, u kra n tikkal ssnen isefka n tidet n tenzert. Da ad tafeḍ ayen tzemreḍ ad tettraǧuḍ sɣur-neɣ, ayen werǧin ad ak-t-nessuter d wayen ara txedmeḍ deg yal tagnit.",
+      "ruleTitle": "Ma tcukkeḍ, ḥbes u siwel-aɣ-d s yiman-ik",
+      "ruleBody": "Ur ttarra ara awal u ur sit ara ɣef yiseɣwan. Mmeslay yid-neɣ s wuṭṭunen d tansiwin n usebter-a, ɣas ma yessen yizen-nni isem-ik, izemzen-ik neɣ azal n tenzert-ik.",
+      "call": "Siwel i hostel",
+      "whatsapp": "Aru-yaɣ-d s WhatsApp",
+      "officialTitle": "Uṭṭunen d tansiwin-nneɣ officiels",
+      "officialNote": "Kra n tikkal nessawal-d s wuṭṭun yeffren. Ma yeḍra-yak waya u tcukkeḍ, ur ttak ara isefka: qḍeɛ tilifun u siwel-aɣ-d s yiman-ik ɣer wuṭṭun officiel. Waya ur aɣ-yettqelliq ara akk.",
+      "phoneLabel": "Tilifun",
+      "waLabel": "WhatsApp",
+      "emailLabel": "Imayl",
+      "webLabel": "Asmel web",
+      "yesTitle": "Ayen izemren ad ak-d-yaweḍ",
+      "yes": [
+        "Asentem n tenzert-ik, imir kan mi ara tt-taɣeḍ.",
+        "Invitation n Chekin i wakken ad txedmeḍ check-in s usiɣen, s yisefka i yessutur lqanun.",
+        "Talɣut ɣef wass n wawaḍ-ik, ɣef parking neɣ ɣef tẓirit-ik, neɣ tiririt ɣef wayen i ɣef aɣ-d-testeqsaḍ.",
+        "Tnefkilt-ik, ma tessutreḍ-tt."
+      ],
+      "noTitle": "Ayen werǧin ad ak-t-nessuter",
+      "no": [
+        "Isefka n tkaṛḍa-k tikkelt nniḍen, ma txelṣeḍ yakan neɣ ma tefkiḍ-aɣ-ten-id yakan i uxelleṣ n tenzert.",
+        "Ad txelṣeḍ neɣ ad tesnetmeḍ tikkelt nniḍen, s useɣwen, tenzert yettwasnetmen yakan.",
+        "Codes n lbanka-k, mots de passe neɣ codes i ak-d-yettawḍen s SMS.",
+        "Ad txedmeḍ kra deg kra n dqiqat kan i wakken ur tettruḥ ara fell-ak tenzert.",
+        "Ad tesbeddeḍ (installer) programme neɣ application i uṣeggem n tenzert-ik."
+      ],
+      "payNote": "Qrib yal tenzert tettwaxdam deg usmel-nneɣ neɣ deg tɣerɣarin am Booking.com, u dinna i tettaruḍ takaṛḍa-k. Nekni nezmer ad ak-tt-nessuter kan ma yella tenzert mazal ur tettwaxelleṣ ara, u waya drus maḍi i iḍerru. Mi ara tt-nesɛu, ur tt-nessutur ara tikkelt nniḍen. Deg kra n tegnatin kan, nettemsefham daɣen yid-k ɣef virement n lbanka. Uqbel ad tefkeḍ takaṛḍa-k, uqbel ad txedmeḍ virement neɣ uqbel ad txelṣeḍ s useɣwen, ɣas ma yettban-d am akken n Chekin, siwel-aɣ-d ɣer wuṭṭun officiel u senqed yid-neɣ azal d uḥsab (compte).",
+      "servicesTitle": "Services i nesseqdac: senqed tansa yal tikkelt",
+      "servicesIntro": "Wi d programmes i yes nxeddem u tzemreḍ ad ten-twaliḍ d amuddar. Uqbel ad taruḍ kra, ẓer tansa s lekmal-is deg ufeggag n navigateur.",
+      "services": [
+        {
+          "name": "Anagraw n tenzert",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "Da i tettaɣeḍ tenzert u txelleṣeḍ mi ara tt-taɣeḍ srid ɣur-neɣ. Tansa tis snat tettawi-k ɣer tmezwarut, dɣa ad twaliḍ direct-book.com. Ma tuɣeḍ tenzert war ma teffɣeḍ seg usebter-nneɣ amezwaru (page d'accueil), deg ufeggag n tansa ad yeqqim yettban-d hostalsolzamora.com."
+        },
+        {
+          "name": "Little Hotelier, n SiteMinder",
+          "urls": [],
+          "desc": "D programme i yes nettḥaz calendrier d tenzert n yimuddar. Anagraw n tenzert d ayla-s, ɣef waya tzemreḍ ad twaliḍ ismawen Little Hotelier, SiteMinder neɣ The Booking Button. Ur ilaq ara ad txelqeḍ compte neɣ ad tkecmeḍ ɣur-s."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Check-in s usiɣen. D lɛadi ma yessuter-ak-d isefka-k d tewlaft n wusnilfu-k n tmagit. Ma yessuter-ak-d axelleṣ, siwel-aɣ-d uqbel ad txelṣeḍ."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "D programme i yes nettṣeggim tenzert d tnefkilt. Ma yewweḍ-ak-d useɣwen n service-a, senqed-it yid-neɣ s tilifun neɣ s WhatsApp uqbel ad taruḍ isefka."
+        },
+        {
+          "name": "Booking.com neɣ Expedia",
+          "urls": [],
+          "desc": "Ma tuɣeḍ tenzert deg yiwet seg tɣerɣarin-a, kcem s yiman-ik ɣer application-is neɣ ɣer usmel-is u ɣer dinna iznan. Ur sseqdac ara iseɣwan i ak-d-yettawḍen s ubrid nniḍen."
+        }
+      ],
+      "servicesFail": "Aseɣwen ur ixeddem ara, ur d-yettldi ara neɣ tcukkeḍ deg-s? Ini-yaɣ-d. Ma ur tezmireḍ ara ad txedmeḍ check-in s usiɣen, ad t-nexdem yid-k mi ara d-taweḍ.",
+      "fakeTitle": "Ḥader iman-ik ɣef yimaylen d yiseɣwan i yettemcabin ɣer wid n tidet",
+      "fakeIntro": "Nesɛa yiwen n yimayl kan: hostalsol{'@'}outlook.com. Asentem d check-in zemren ad ak-d-awḍen seg services n ufella. Yal tansa nniḍen i yesseqdacen isem-nneɣ mačči nneɣ, ɣas ma tettemcabi aṭas.",
+      "fakeCaption": "Imedyaten n tansiwin n tkerkas",
+      "fakeReal": "Tin n tidet",
+      "fakeFake": "Tin n tkerkas",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "Deg useɣwen, ayen yesɛan azal d taggara n wayen yellan uqbel slash amezwaru (/). Deg yimedyaten n tkerkas, asmel anda ara tkecmeḍ s tidet d example.com yal tikkelt.",
+        "Nadi isekkilen yettwabeddlen: zéro deg umkan n o, i majuscule deg umkan n l, neɣ tiret yernan.",
+        "Isem n win i d-yuznen, «Hostal Sol Zamora», yal yiwen yezmer ad t-yaru.",
+        "Ula d tansa n tidet ur teḍmin ara, acku zemren ad tt-zewwren daɣen. Ma yessuter-ak-d yizen idrimen neɣ mots de passe, neɣ yenna-yak s lɛejla, siwel-aɣ-d."
+      ],
+      "dataTitle": "D acu nxeddem s yisefka-k",
+      "dataIntro": "Yal service yettaṭṭaf isefka yemgaraden, ɛla ḥsab n wayen ixeddem.",
+      "data": [
+        {
+          "name": "Mi ara taɣeḍ tenzert",
+          "desc": "Isem, tilifun, imayl, tansa d yisefka n uxelleṣ. Tettaruḍ-ten deg unagraw n tenzert n Little Hotelier, mačči deg usebter nneɣ. Ma tuɣeḍ tenzert deg Booking.com neɣ Expedia, d nettat i yettaṭṭafen isefka-nni u tettak-aɣ-d wid n tenzert-ik."
+        },
+        {
+          "name": "Mi ara txedmeḍ check-in",
+          "desc": "Isefka n wusnilfu-k n tmagit d wid i yessutur Umarur Aɣelnan 933/2021 n Spanya. Nettaṭṭaf-iten s Chekin neɣ deg talalt, u ilaq fell-aneɣ s lqanun ad ten-nazen i lḥukuma (autorités)."
+        },
+        {
+          "name": "Mi ara tessutreḍ tnefkilt",
+          "desc": "Isem neɣ isem n tkebbanit, NIF neɣ CIF d tansa tafiskalt. Nesseqdac-iten i wakken ad naru tnefkilt s programmes-nneɣ, Little Hotelier d Hotelier Tools."
+        },
+        {
+          "name": "Mi ara aɣ-d-taruḍ",
+          "desc": "Izen-ik yettaweḍ-d ɣer yimayl-nneɣ n Outlook neɣ ɣer WhatsApp. Ur aɣ-d-ttazen ara syinna takaṛḍa-k, mots de passe-ik neɣ tiwlafin n wusnilfu-k."
+        }
+      ],
+      "dataRights": "Tzemreḍ ad aɣ-d-tessutreḍ ad twaliḍ, ad tṣeggmeḍ neɣ ad nekkes isefka-k: aru-yaɣ-d ɣer hostalsol{'@'}outlook.com. Kra deg-sen ilaq ad ten-neǧǧ acku yessutur-it lqanun. Ma twalaḍ ur ten-nesseqdac ara akken ilaq, tzemreḍ ad tcetkiḍ ɣer Agencia Española de Protección de Datos (aepd.es).",
+      "casesTitle": "D acu ara txedmeḍ deg yal tagnit",
+      "cases": [
+        {
+          "q": "Yewweḍ-iyi-d yizen i deg cukkeɣ",
+          "a": "Ur sit ara ɣef kra, ur ttarra ara awal u ur ttekkes ara izen-nni. Azen-aɣ-t-id s imayl ɣer hostalsol{'@'}outlook.com, waya yif tugna n ugdil. Ddaw-a ad ak-d-nini amek. Ma tcukkeḍ, siwel-aɣ-d."
+        },
+        {
+          "q": "Sitiɣ ɣef useɣwen, maca ur uriɣ kra",
+          "a": "Mdel asebter u ur xeddem ara télécharger i kra. Ma yella ufaylu yettwaxedmen télécharger, ur t-ttaldi ara u sseqdec antivirus."
+        },
+        {
+          "q": "Uriɣ isefka n tkaṛḍa-w neɣ code n lbanka",
+          "a": "Siwel tura kan i lbanka-k, ɣer wuṭṭun yellan ɣef tkaṛḍa-k. Ini-yasen ad ḥebsen takaṛḍa u ẓer ayen yeffɣen seg uḥsab-ik. Syin, eǧǧ izen-nni ɣur-k u cetki ɣer lbulis."
+        },
+        {
+          "q": "Uriɣ mot de passe",
+          "a": "Beddel-it tura, ula d deg yismal nniḍen anda i t-tesseqdaceḍ, u sermed vérification en deux étapes."
+        },
+        {
+          "q": "Uzneɣ tawlaft n wusnilfu-w",
+          "a": "Ini-yaɣ-d i wakken ad nsenqed ma yella aseɣwen-nni d ayla-nneɣ. Ma mačči nneɣ, cetki ɣer lbulis: zemren ad sseqdcen tawlaft-nni i wakken ad inin d kečč."
+        },
+        {
+          "q": "Yessawel-iyi-d yiwen s yisem n hostel",
+          "a": "Ur ttak ara isefka u ur ttxelliṣ ara s tilifun. Qḍeɛ tilifun u siwel-aɣ-d s yiman-ik."
+        }
+      ],
+      "helpNote": "Deg Spanya tzemreḍ daɣen ad tessiwleḍ baṭel i 017, uṭṭun n tallelt n INCIBE ɣef taɣellist n internet, yal ass seg 8:00 ar 23:00. Ttarran-d daɣen s WhatsApp ɣef +34 900 116 117.",
+      "topicsTitle": "Asgid awezlan i taɣellist-ik deg internet",
+      "topicsIntro": "Yelha i tenzert-ik ɣur-neɣ d yal tenzert nniḍen. Ldi asentel i tebɣiḍ.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Timatarin i d-yeqqaren izen d takellext",
+          "items": [
+            "Yeqqar-ak s lɛejla: «ɣur-k 24 saɛa» neɣ «ad truḥ fell-ak tenzert».",
+            "Yessutur-ak-d ad txelṣeḍ, ad tsenqdeḍ takaṛḍa neɣ ad tesnetmeḍ isefka s useɣwen.",
+            "Yessutur-ak-d code i ak-d-yewwḍen tura kan s SMS.",
+            "Yebɣa ad tkemmleḍ deg umkan nniḍen, am seg Booking.com ɣer WhatsApp.",
+            "Yessen isefka n tidet n tenzert-ik. Waya ur d-yemmal ara belli izen-nni n tidet."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Amek ara teẓreḍ anwa i d-yuznen imayl s tidet",
+          "items": [
+            "Deg tilifun, siti ɣef yisem n win i t-id-yuznen i wakken ad twaliḍ tansa s lekmal-is.",
+            "Deg ordinateur, siti ɣef yisem neɣ ɣef flèche i yellan ɣer yidis-is.",
+            "Ɣer tansa seg {'@'} ar taggara. Dinna i tettili s umata tkellext.",
+            "Ma tettban-d tansa d tin n tidet maca tcukkeḍ deg yizen, steqsi ɣas akken."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Amek ara tsenqdeḍ aseɣwen uqbel ad t-teldiḍ",
+          "items": [
+            "Deg ordinateur, sers souris ɣef useɣwen war ma tsitiḍ, u ẓer tansa i d-yettbanen.",
+            "Deg tilifun, eǧǧ aḍad-ik ɣef useɣwen i wakken ad twaliḍ tansa uqbel ad t-teldiḍ.",
+            "Cadenas n navigateur yeqqar-d kan belli connexion d chiffrée. Ula d asmel n tkerkas yezmer ad t-yesɛu.",
+            "Ḥader iman-ik ɣef yiseɣwan yettwasseɣzlen d codes QR i yettawin ɣer usebter n uxelleṣ.",
+            "Ayen yifen i taɣellist d ur tesseqdaceḍ ara aseɣwen: aru tansa s yiman-ik neɣ ldi application officielle."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Axelleṣ s tkaṛḍa s lehna",
+          "items": [
+            "Uqbel ad tqebleḍ axelleṣ deg application n lbanka, ɣer azal d yisem n tḥanut.",
+            "Code n lbanka d win yeqqebblen axelleṣ. Ur t-ttak i ḥedd, ula d i win ak-d-yennan yessawal-d seg lbanka.",
+            "Ma tesɛa lbanka-k tikaṛḍiwin virtuelles neɣ tikaṛḍiwin s limite, sseqdec-itent i tiɣin deg internet.",
+            "Sermed alertes n lbanka i wakken ad teẓreḍ imir kan yal azal i yeffɣen."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Ḥrez tawlaft n wusnilfu-k",
+          "items": [
+            "I check-in, azen-itt kan deg guest.chekin.com neɣ sken asnilfu deg talalt.",
+            "Ur tt-ttazen ara s WhatsApp neɣ s imayl.",
+            "Ma ur tebɣiḍ ara ad txedmeḍ check-in s usiɣen, ad t-nexdem yid-k mi ara d-taweḍ."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Ḥrez imayl-ik d comptes-ik",
+          "items": [
+            "Sseqdec mot de passe yemgaraden deg yal asmel. Gestionnaire de mots de passe ad k-iɛiwen ad ten-id-tecfuḍ.",
+            "Sermed vérification en deux étapes, ladɣa deg yimayl-ik d yismal anda i tettaɣeḍ tenzert.",
+            "Imayl-ik yesɛa azal ameqqran akk: win i ikecmen ɣur-s yezmer ad iwali tenzert-ik u ad ibeddel mots de passe nniḍen.",
+            "Seg wakud ɣer wayeḍ, ẓer appareils yeqqnen ɣer comptes-ik u ssuffeɣ wid ur tessineḍ ara."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Aseqdec n wifi mi ara tessikileḍ",
+          "items": [
+            "Senqed isem n réseau ɣer wid ixeddmen dinna uqbel ad teqqneḍ. Deg hostel, steqsi-yaɣ-d.",
+            "Ma tessuter-ak-d wifi takaṛḍa neɣ mot de passe n yimayl-ik, ffeɣ seg-s.",
+            "I wakken ad tkecmeḍ ɣer lbanka-k, yif ad tesseqdceḍ données n tilifun.",
+            "Eǧǧ yal tikkelt tilifun-ik d navigateur-ik d imaynuten (mise à jour)."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Tilifun, SMS d WhatsApp",
+          "items": [
+            "Uṭṭun i twalaḍ ɣef ugdil, zemren ad t-zewwren. Ma tcukkeḍ, qḍeɛ u siwel s yiman-ik ɣer wuṭṭun officiel.",
+            "Werǧin ad tefkeḍ code de vérification n WhatsApp i yiwen: yes-s zemren ad ak-kksen compte-ik.",
+            "Ma yessuter-ak-d yiwen s tilifun ad tesbeddeḍ programme n contrôle à distance, ur t-xeddem ara.",
+            "Tawlaft d yisem n profil n WhatsApp, yal yiwen yezmer ad ten-yenɣel."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Ma kellxen-k yakan: d acu ara txedmeḍ, seg umezwaru ar uneggaru",
+          "items": [
+            "Siwel i lbanka-k, ḥbes takaṛḍa u cetki ɣef yidrimen yeffɣen ur tessineḍ ara.",
+            "Beddel mots de passe i yessen ukellax, seg appareil i deg tettamneḍ.",
+            "Eǧǧ kullec ɣur-k: imaylen, iznan, uṭṭunen, iseɣwan d reçus. Ur ttekkes ara kra.",
+            "Cetki ɣer Policía Nacional neɣ Guardia Civil s wayen-nni akk i teǧǧiḍ ɣur-k (preuves).",
+            "Ini-yaɣ-d i wakken ad nsenqed u ad nɛeggen i yimuddar nniḍen."
+          ]
+        }
+      ],
+      "reportTitle": "Ini-yaɣ-d s imayl, ad ak-nini tanmmirt seg wul",
+      "reportBody": "Aru-yaɣ-d ɣer hostalsol{'@'}outlook.com s wayen akk tessneḍ. Yal izen yettɛawan-aɣ ad nḥrez imuddar nniḍen.",
+      "reportBtn": "Ini-yaɣ-d s imayl",
+      "reportSubject": "Izen i deg cukkeɣ",
+      "reportSteps": [
+        "Ma d imayl, azen-aɣ-t-id s «Transférer», ur xeddem ara tugna n ugdil. Ayen yifen d «Transférer en tant que pièce jointe», acku yettǧǧa isefka i d-yemmalen ansi i d-yusa. Ma ur tufiḍ ara ixiyar-nni, azen-it s «Transférer» kan.",
+        "Ma d SMS, WhatsApp neɣ asiwel n tilifun, azen-aɣ-d s imayl uṭṭun s lekmal-is, aḍris d tugna n ugdil ma tesɛiḍ-tt.",
+        "Ini-yaɣ-d ass d wakud i deg ak-d-yewweḍ, seg wanta tansa neɣ uṭṭun, u anda i tuɣeḍ tenzert.",
+        "Ini-yaɣ-d ma tsitiḍ ɣef useɣwen, ma teldiḍ afaylu, ma turiḍ isefka neɣ ma txelṣeḍ kra.",
+        "Ur aɣ-d-ttazen ara uṭṭun n tkaṛḍa-k, mots de passe neɣ codes."
+      ],
+      "reportDoubt": "Ur teẓriḍ ara ma yusa-d sɣur-neɣ? Steqsi-yaɣ-d uqbel ad txedmeḍ kra, s imayl, s tilifun neɣ s WhatsApp. Ɣas ma deg taggara ulac ugur, nesmenyif ad aɣ-d-testeqsiḍ.",
+      "reportMail": [
+        "Azul,",
+        "Yewweḍ-iyi-d yizen i deg cukkeɣ. Ha-t-a wayen ssneɣ:",
+        "- Ass d wakud:",
+        "- Tansa neɣ uṭṭun ansi i d-yusa:",
+        "- Anda i uɣeɣ tenzert (asmel-nwen, Booking.com, Expedia...):",
+        "- D acu i yi-d-yessuter:",
+        "- Ma sitiɣ ɣef useɣwen, ma ldiɣ afaylu, ma uriɣ isefka neɣ ma xelṣeɣ:",
+        "Ad awen-d-azneɣ izen-nni original, d pièce jointe neɣ s «Transférer»."
+      ]
     }
   },
   "common": {

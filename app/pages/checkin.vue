@@ -41,7 +41,7 @@
               {{ t('pages.checkin.ctaTitle') }}
             </h2>
             <p class="ci-cta__desc">{{ t('pages.checkin.ctaDesc') }}</p>
-            <NuxtLink v-if="hasSecurity" :to="localePath('seguridad')" class="ci-cta__safety">
+            <NuxtLink :to="localePath('seguridad')" class="ci-cta__safety">
               {{ t('pages.seguridad.heading') }} →
             </NuxtLink>
           </div>
@@ -165,7 +165,7 @@
 
 <script setup lang="ts">
 import type { CheckinStep } from '~/types'
-const { t, tm, rt, locale } = useI18n()
+const { t, tm, rt } = useI18n()
 
 useSeo({
   title:       computed(() => t('pages.checkin.title')),
@@ -183,8 +183,6 @@ defineOgImage('HostalSol', {
 const cfg      = useRuntimeConfig()
 const siteUrl  = (cfg.public.siteUrl as string).replace(/\/$/, '')
 const localePath = useLocalePath()
-// The security page only exists in Spanish and English (defineI18nRoute)
-const hasSecurity = computed(() => ['es', 'en'].includes(locale.value))
 
 // HowTo rich results were retired by Google in 2023 — breadcrumb only.
 useJsonLd([

@@ -38,7 +38,8 @@
     "contact": "Contact",
     "about": "Over ons",
     "search": "Zoeken",
-    "searchPlaceholder": "Zoek kamers, diensten, vragen..."
+    "searchPlaceholder": "Zoek kamers, diensten, vragen...",
+    "seguridad": "Veiligheid"
   },
   "hero": {
     "tag": "Historisch centrum · Zamora",
@@ -193,6 +194,26 @@
     "openIn": "Openen in",
     "guideNote": "Calle Benavente 2; als de deur niet open is, bel dan aan op de 3e verdieping via het paneel rechts en ga met de trap of lift naar de derde verdieping.",
     "guideLinkText": "→ Volledige aanrijgids"
+  },
+  "homeSecurity": {
+    "tag": "Veiligheid",
+    "title": "Boek met een gerust hart",
+    "lead": "Er zijn oplichters die zich voordoen als hotels en andere accommodaties. We leggen uit hoe je onze berichten herkent en wat je kunt doen als iets niet klopt.",
+    "points": [
+      {
+        "title": "Controleer het adres",
+        "text": "Je boekt op direct-book.com en checkt in op guest.chekin.com."
+      },
+      {
+        "title": "Geen dringende betalingen",
+        "text": "We zetten je niet onder druk om te betalen, en als je ons je kaart al hebt gegeven, vragen we er niet opnieuw om."
+      },
+      {
+        "title": "Twijfel je? Vraag het ons",
+        "text": "Stuur het bericht door naar hostalsol{'@'}outlook.com of bel ons voordat je iets doet."
+      }
+    ],
+    "cta": "Bekijk de veiligheidsgids"
   },
   "parking": {
     "title": "Parkeergids",
@@ -1079,7 +1100,7 @@
       },
       {
         "q": "Ik heb een bericht gekregen waarin ik mijn boeking via een link moet verifiëren of betalen. Komt dat van jullie?",
-        "a": "Nee. Er gaat een golf van nepberichten rond, vooral via WhatsApp, die zich voordoen als berichten van accommodaties en boekingsplatforms. Daarin staat dat je je boeking moet verifiëren of dringend via een link moet betalen, of dat de kamer wordt vrijgegeven als je dat niet binnen 24 uur doet. Dit is oplichting: klik niet op de link en vul je kaartgegevens niet in. We zullen je nooit via WhatsApp om een betaling vragen, en je boeking wordt nooit geannuleerd omdat je een dringende betaling niet hebt gedaan. De enige betaling die we je eventueel kunnen vragen, verloopt uitsluitend via guest.chekin.com. Krijg je zo'n bericht, stuur ons dan een screenshot met het nummer en de tekst via WhatsApp naar +34 639 980 253 of per e-mail naar hostalsol{'@'}outlook.com, en meld het ook bij Booking.com als je daar hebt geboekt.",
+        "a": "Nee. Er gaat een golf van nepberichten rond, vooral via WhatsApp, die zich voordoen als berichten van accommodaties en boekingsplatforms. Daarin staat dat je je boeking moet verifiëren of dringend via een link moet betalen, of dat de kamer wordt vrijgegeven als je dat niet binnen 24 uur doet. Dit is oplichting: klik niet op de link en vul je kaartgegevens niet in. We zullen je nooit via WhatsApp om een betaling vragen, en je boeking wordt nooit geannuleerd omdat je een dringende betaling niet hebt gedaan. Alleen als de boeking nog niet is betaald, zouden we je om je kaart kunnen vragen, en als we die eenmaal hebben, vragen we er niet opnieuw om. Vraagt iemand je om een betaling, bel ons dan op +34 980 533 152 voordat je betaalt. Krijg je zo'n bericht, stuur het dan per e-mail door naar hostalsol{'@'}outlook.com met het nummer, de tekst en zoveel mogelijk details, en meld het ook bij Booking.com als je daar hebt geboekt.",
         "tags": [
           "oplichting",
           "fraude",
@@ -1095,14 +1116,14 @@
         ],
         "links": [
           {
-            "label": "Screenshot sturen via WhatsApp",
-            "url": "https://wa.me/34639980253",
-            "icon": "message-circle"
-          },
-          {
             "label": "E-mail sturen",
             "url": "mailto:hostalsol{'@'}outlook.com",
             "icon": "mail"
+          },
+          {
+            "label": "Stuur een WhatsApp",
+            "url": "https://wa.me/34639980253",
+            "icon": "message-circle"
           }
         ]
       },
@@ -1688,6 +1709,270 @@
       "fSent": "Bedankt! Je bericht is klaargemaakt in je e-mailclient. Als het niet opent, schrijf ons direct op hostalsol{'@'}outlook.com.",
       "parkingNote": "Als je vraag over parkeren gaat, hebben we een volledige gids met alle nabijgelegen opties:",
       "parkingLink": "Bekijk parkeergids →"
+    },
+    "seguridad": {
+      "title": "Veiligheid: zo herken je een bericht van ons",
+      "description": "Wat Hostal Sol je stuurt en waar we nooit om vragen, onze officiële contactgegevens en wat je doet als je een verdacht bericht krijgt.",
+      "tag": "Veiligheid",
+      "heading": "Hoe weet je of een bericht van ons komt?",
+      "lead": "Er zijn oplichters die zich voordoen als accommodaties en soms kennen ze echte gegevens van een boeking. Hier lees je wat je van ons kunt verwachten, waar we je nooit om zullen vragen en wat je in elke situatie moet doen.",
+      "ruleTitle": "Twijfel je? Stop en bel ons zelf",
+      "ruleBody": "Antwoord niet en klik niet op links. Neem contact met ons op via de gegevens op deze pagina, ook als het bericht je naam, je verblijfsdata of het bedrag van je boeking kent.",
+      "call": "Bel het hostal",
+      "whatsapp": "Stuur een WhatsApp",
+      "officialTitle": "Onze officiële contactgegevens",
+      "officialNote": "Soms bellen we met een afgeschermd nummer. Gebeurt dat en vertrouw je het niet helemaal, geef dan geen gegevens: hang op en bel ons zelf op het officiële nummer. We vinden dat helemaal niet erg.",
+      "phoneLabel": "Telefoon",
+      "waLabel": "WhatsApp",
+      "emailLabel": "E-mail",
+      "webLabel": "Website",
+      "yesTitle": "Wat je wel kunt ontvangen",
+      "yes": [
+        "De bevestiging van je boeking, direct nadat je hebt geboekt.",
+        "Een uitnodiging van Chekin om online in te checken, met de gegevens die de wet vereist.",
+        "Informatie over je aankomst, parkeren of je verblijf, of het antwoord op iets wat je ons hebt gevraagd.",
+        "Je factuur, als je daarom hebt gevraagd."
+      ],
+      "noTitle": "Wat we je nooit zullen vragen",
+      "no": [
+        "Opnieuw je kaartgegevens, als je al hebt betaald of ons je kaart al hebt gegeven om de boeking te betalen.",
+        "Om een boeking die al bevestigd is, via een link opnieuw te betalen of te bevestigen.",
+        "Codes van je bank, wachtwoorden of codes die je per sms krijgt.",
+        "Om binnen een paar minuten te handelen zodat je je boeking niet kwijtraakt.",
+        "Om een programma of app te installeren waarmee je je boeking beheert."
+      ],
+      "payNote": "Bijna alle boekingen worden gedaan op onze website of op platforms zoals Booking.com, en daar vul je je kaart in. Alleen als de boeking nog niet is betaald, zouden we je er zelf om kunnen vragen. Dat komt heel zelden voor, en als we je kaart eenmaal hebben, vragen we er niet opnieuw om. In enkele gevallen spreken we ook een bankoverschrijving af. Bel ons op het officiële nummer voordat je je kaart geeft, geld overmaakt of via een link betaalt, ook als die van Chekin lijkt te komen, en controleer samen met ons het bedrag en het rekeningnummer.",
+      "servicesTitle": "Diensten die we gebruiken: controleer altijd het adres",
+      "servicesIntro": "Dit zijn de diensten waarmee we werken en die je als gast kunt tegenkomen. Bekijk het volledige adres in de adresbalk van je browser voordat je iets invult.",
+      "services": [
+        {
+          "name": "Boekingsmotor",
+          "urls": [
+            "direct-book.com",
+            "app.thebookingbutton.com"
+          ],
+          "desc": "Hier boek en betaal je als je rechtstreeks bij ons boekt. Het tweede adres brengt je naar het eerste, dus je ziet direct-book.com. Als je boekt zonder onze homepage te verlaten, blijf je in de adresbalk hostalsolzamora.com zien."
+        },
+        {
+          "name": "Little Hotelier, van SiteMinder",
+          "urls": [],
+          "desc": "Het programma waarmee we de kalender en de boekingen bijhouden. De boekingsmotor is van hen, daarom kun je de namen Little Hotelier, SiteMinder of The Booking Button tegenkomen. Je hoeft geen account aan te maken en er ook niet in te loggen."
+        },
+        {
+          "name": "Chekin",
+          "urls": [
+            "guest.chekin.com"
+          ],
+          "desc": "Online inchecken. Het is normaal dat je hier om je gegevens en een foto van je identiteitsbewijs wordt gevraagd. Wordt er om een betaling gevraagd, bel ons dan voordat je betaalt."
+        },
+        {
+          "name": "Hotelier Tools",
+          "urls": [],
+          "desc": "Het programma waarmee we boekingen en facturen beheren. Krijg je een link van deze dienst, controleer die dan eerst bij ons via telefoon of WhatsApp voordat je gegevens invult."
+        },
+        {
+          "name": "Booking.com of Expedia",
+          "urls": [],
+          "desc": "Heb je op een van deze platforms geboekt, open dan zelf de app of de website en bekijk je berichten daar. Gebruik geen links die je op een andere manier krijgt."
+        }
+      ],
+      "servicesFail": "Werkt een link niet, laadt hij niet of vind je hem vreemd? Laat het ons weten. Als online inchecken niet lukt, doen we het samen met je bij aankomst.",
+      "fakeTitle": "Pas op voor e-mails en links die erop lijken",
+      "fakeIntro": "Ons enige e-mailadres is hostalsol{'@'}outlook.com. Bevestigingen en de uitnodiging om in te checken kunnen van de bovenstaande diensten komen. Elk ander adres dat onze naam gebruikt, is niet van ons, hoeveel het er ook op lijkt.",
+      "fakeCaption": "Voorbeelden van valse adressen",
+      "fakeReal": "Het echte",
+      "fakeFake": "Een imitatie",
+      "fakes": [
+        {
+          "real": "hostalsol{'@'}outlook.com",
+          "fake": "hostalsol{'@'}outlook.com.example.com"
+        },
+        {
+          "real": "guest.chekin.com",
+          "fake": "guest.chekin.com.example.com"
+        },
+        {
+          "real": "direct-book.com",
+          "fake": "direct-book.example.com"
+        },
+        {
+          "real": "hostalsolzamora.com",
+          "fake": "example.com/hostalsolzamora"
+        }
+      ],
+      "fakeTips": [
+        "Bij een link telt het einde van het deel vóór de eerste schuine streep (/). In de voorbeelden van valse adressen is de echte website altijd example.com.",
+        "Let op verwisselde tekens: een nul in plaats van een o, een hoofdletter i in plaats van een l, of een streepje te veel.",
+        "De naam die als afzender verschijnt, “Hostal Sol Zamora”, kan iedereen instellen.",
+        "Zelfs het juiste adres is geen garantie, want ook dat kan worden vervalst. Vraagt het bericht om geld of wachtwoorden, of word je opgejaagd, bel ons dan."
+      ],
+      "dataTitle": "Wat we met je gegevens doen",
+      "dataIntro": "Elke dienst krijgt andere gegevens, afhankelijk van het doel van de dienst.",
+      "data": [
+        {
+          "name": "Als je boekt",
+          "desc": "Naam, telefoonnummer, e-mailadres, postadres en betaalgegevens. Je vult ze in de boekingsmotor van Little Hotelier in, niet in een formulier van ons. Boek je via Booking.com of Expedia, dan verzamelt dat platform ze en geeft het ons de gegevens van je boeking door."
+        },
+        {
+          "name": "Als je incheckt",
+          "desc": "De gegevens van je identiteitsbewijs en de gegevens die het Spaanse Koninklijk Besluit 933/2021 vereist. Ze worden verzameld via Chekin of bij de receptie, en we zijn verplicht ze aan de autoriteiten door te geven."
+        },
+        {
+          "name": "Als je een factuur vraagt",
+          "desc": "Naam of bedrijfsnaam, fiscaal nummer en factuuradres. We gebruiken ze om de factuur op te stellen met onze beheerprogramma's, Little Hotelier en Hotelier Tools."
+        },
+        {
+          "name": "Als je ons schrijft",
+          "desc": "Je bericht komt binnen in onze Outlook-mailbox of op WhatsApp. Stuur ons langs die weg niet je kaart, je wachtwoorden of foto's van je identiteitsbewijs."
+        }
+      ],
+      "dataRights": "Je kunt ons vragen je gegevens in te zien, te corrigeren of te verwijderen door te schrijven naar hostalsol{'@'}outlook.com. Sommige gegevens moeten we bewaren omdat de wet dat vereist. Vind je dat we er niet goed mee omgaan, dan kun je een klacht indienen bij de Spaanse autoriteit voor gegevensbescherming (aepd.es).",
+      "casesTitle": "Wat je in elke situatie moet doen",
+      "cases": [
+        {
+          "q": "Ik heb een verdacht bericht gekregen",
+          "a": "Klik nergens op, antwoord niet en verwijder het niet. Stuur het per e-mail door naar hostalsol{'@'}outlook.com, dat is beter dan een screenshot. Verderop leggen we uit hoe. Bel ons als je twijfelt."
+        },
+        {
+          "q": "Ik heb op de link geklikt, maar niets ingevuld",
+          "a": "Sluit de pagina en download niets. Is er toch een bestand gedownload, open het dan niet en voer een virusscan uit."
+        },
+        {
+          "q": "Ik heb mijn kaartgegevens of een code van de bank ingevuld",
+          "a": "Bel nu meteen je bank, op het nummer dat op je kaart staat. Laat de kaart blokkeren en controleer je transacties. Bewaar daarna het bericht en doe aangifte bij de politie."
+        },
+        {
+          "q": "Ik heb een wachtwoord ingevuld",
+          "a": "Wijzig het meteen, ook op andere sites waar je hetzelfde wachtwoord gebruikt, en schakel verificatie in twee stappen in."
+        },
+        {
+          "q": "Ik heb een foto van mijn identiteitsbewijs gestuurd",
+          "a": "Laat het ons weten, dan controleren we of de link van ons was. Was dat niet zo, doe dan aangifte bij de politie: iemand zou de foto kunnen gebruiken om zich als jou voor te doen."
+        },
+        {
+          "q": "Iemand heeft me gebeld namens het hostal",
+          "a": "Geef geen gegevens en betaal niet via de telefoon. Hang op en bel ons zelf."
+        }
+      ],
+      "helpNote": "In Spanje kun je ook gratis bellen naar 017, de hulplijn voor cyberveiligheid van INCIBE, elke dag van 8:00 tot 23:00. Ze zijn ook bereikbaar via WhatsApp op +34 900 116 117.",
+      "topicsTitle": "Korte gids om jezelf online te beschermen",
+      "topicsIntro": "Handig voor je boeking bij ons en voor elke andere boeking. Open het onderwerp dat je interesseert.",
+      "topics": [
+        {
+          "id": "signs",
+          "q": "Signalen dat een bericht oplichting is",
+          "items": [
+            "Het jaagt je op: “je hebt 24 uur” of “je raakt je boeking kwijt”.",
+            "Het vraagt je om via een link te betalen, je kaart te verifiëren of gegevens te bevestigen.",
+            "Het vraagt om een code die je net per sms hebt gekregen.",
+            "Het wil dat je via een ander kanaal verdergaat, bijvoorbeeld van Booking.com naar WhatsApp.",
+            "Het kent echte gegevens van je boeking. Dat bewijst niet dat het echt is."
+          ]
+        },
+        {
+          "id": "sender",
+          "q": "Zo zie je wie een e-mail echt heeft gestuurd",
+          "items": [
+            "Tik op je telefoon op de naam van de afzender om het volledige adres te zien.",
+            "Klik op de computer op de naam of op het pijltje ernaast.",
+            "Lees het adres vanaf de {'@'} tot het einde. Daar zitten de trucs meestal.",
+            "Lijkt het adres te kloppen maar is het bericht vreemd, vraag het dan toch na."
+          ]
+        },
+        {
+          "id": "links",
+          "q": "Zo controleer je een link voordat je hem opent",
+          "items": [
+            "Ga op de computer met de muis over de link zonder te klikken en bekijk het adres dat verschijnt.",
+            "Houd op je telefoon je vinger op de link om het adres te zien voordat je hem opent.",
+            "Het slotje in de browser betekent alleen dat de verbinding versleuteld is. Een valse website kan er ook een hebben.",
+            "Wees op je hoede voor verkorte links en QR-codes die naar een betaalpagina leiden.",
+            "Het veiligst is om de link niet te gebruiken: typ zelf het adres in of open de officiële app."
+          ]
+        },
+        {
+          "id": "card",
+          "q": "Veilig betalen met je kaart",
+          "items": [
+            "Lees het bedrag en de naam van het bedrijf voordat je een betaling in je bankapp goedkeurt.",
+            "Met een code van de bank geef je toestemming voor een transactie. Geef die code aan niemand, ook niet aan iemand die zegt namens de bank te bellen.",
+            "Biedt je bank virtuele kaarten of kaarten met een limiet aan, gebruik die dan voor online aankopen.",
+            "Zet meldingen voor transacties aan, zodat je elke afschrijving meteen ziet."
+          ]
+        },
+        {
+          "id": "id",
+          "q": "Zorgvuldig omgaan met de foto van je identiteitsbewijs",
+          "items": [
+            "Upload de foto voor het inchecken alleen op guest.chekin.com of laat je identiteitsbewijs zien bij de receptie.",
+            "Stuur de foto niet via WhatsApp of e-mail.",
+            "Wil je niet online inchecken, dan doen we het samen met je bij aankomst."
+          ]
+        },
+        {
+          "id": "accounts",
+          "q": "Je e-mail en accounts beschermen",
+          "items": [
+            "Gebruik voor elke site een ander wachtwoord. Een wachtwoordmanager helpt je ze te onthouden.",
+            "Schakel verificatie in twee stappen in, vooral voor je e-mail en de websites waar je boekt.",
+            "Je e-mail is het belangrijkst: wie daarin komt, kan je boekingen zien en andere wachtwoorden wijzigen.",
+            "Controleer af en toe welke apparaten verbonden zijn en meld de apparaten af die je niet herkent."
+          ]
+        },
+        {
+          "id": "wifi",
+          "q": "Wifi gebruiken op reis",
+          "items": [
+            "Controleer de naam van het netwerk bij het personeel voordat je verbinding maakt. In het hostal kun je het ons vragen.",
+            "Vraagt een wifinetwerk om je kaart of het wachtwoord van je e-mail, verbreek dan de verbinding.",
+            "Voor je bankzaken kun je beter mobiele data gebruiken.",
+            "Houd je telefoon en browser up-to-date."
+          ]
+        },
+        {
+          "id": "calls",
+          "q": "Telefoontjes, sms en WhatsApp",
+          "items": [
+            "Het nummer dat je op je scherm ziet, kan vervalst zijn. Twijfel je, hang dan op en bel zelf het officiële nummer.",
+            "Deel nooit de verificatiecode van WhatsApp: daarmee kunnen ze je account overnemen.",
+            "Installeer geen programma's voor bediening op afstand omdat iemand aan de telefoon dat vraagt.",
+            "De foto en naam van een WhatsApp-profiel kan iedereen kopiëren."
+          ]
+        },
+        {
+          "id": "victim",
+          "q": "Als je er al in bent getrapt: wat je moet doen en in welke volgorde",
+          "items": [
+            "Bel je bank, blokkeer de kaart en betwist de afschrijvingen die je niet herkent.",
+            "Wijzig de getroffen wachtwoorden vanaf een apparaat dat je vertrouwt.",
+            "Bewaar alles: e-mails, berichten, nummers, links en betaalbewijzen. Verwijder niets.",
+            "Doe met dat bewijsmateriaal aangifte bij de politie (in Spanje de Policía Nacional of de Guardia Civil).",
+            "Laat het ons weten, zodat we het kunnen controleren en andere gasten kunnen waarschuwen."
+          ]
+        }
+      ],
+      "reportTitle": "Laat het ons per e-mail weten, we stellen dat echt op prijs",
+      "reportBody": "Schrijf ons op hostalsol{'@'}outlook.com met zoveel mogelijk details. Elke melding helpt ons om andere gasten te beschermen.",
+      "reportBtn": "Meld het per e-mail",
+      "reportSubject": "Melding van een verdacht bericht",
+      "reportSteps": [
+        "Is het een e-mail, stuur die dan naar ons door in plaats van een screenshot te maken. Het beste is “Doorsturen als bijlage”, want dan blijven de gegevens bewaard die laten zien waar de e-mail vandaan kwam. Kun je die optie niet vinden, stuur de e-mail dan op de gewone manier door.",
+        "Is het een sms, een WhatsApp-bericht of een telefoontje, stuur ons dan per e-mail het volledige nummer, de tekst en een screenshot als je die hebt.",
+        "Vertel ons op welke dag en hoe laat je het hebt ontvangen, van welk adres of nummer het kwam en waar je hebt geboekt.",
+        "Laat ons weten of je op een link hebt geklikt, een bestand hebt geopend, gegevens hebt ingevuld of iets hebt betaald.",
+        "Stuur ons niet je kaartnummer, wachtwoorden of codes."
+      ],
+      "reportDoubt": "Weet je niet of het van ons komt? Vraag het ons voordat je iets doet, per e-mail, telefoon of WhatsApp. Ook als het uiteindelijk niets blijkt te zijn, hebben we liever dat je het vraagt.",
+      "reportMail": [
+        "Hallo,",
+        "Ik heb een verdacht bericht ontvangen. Dit zijn de details:",
+        "- Datum en tijd:",
+        "- Adres of nummer waar het vandaan kwam:",
+        "- Waar ik heb geboekt (jullie website, Booking.com, Expedia...):",
+        "- Wat er van me werd gevraagd:",
+        "- Of ik op een link heb geklikt, een bestand heb geopend, gegevens heb ingevuld of heb betaald:",
+        "Ik voeg het originele bericht als bijlage toe of stuur het door."
+      ]
     }
   },
   "common": {
