@@ -75,11 +75,6 @@ const chips = [
   margin: 0 0 20px;
 }
 
-/* Long words, e.g. German "Hotelgeschichte", overflow the smallest phones */
-@media (max-width: 360px) {
-  .about__title { hyphens: auto; overflow-wrap: anywhere; }
-}
-
 .about__body {
   color: #5a5a50;
   line-height: 1.8;
@@ -141,6 +136,13 @@ const chips = [
   font-size: 13.5px;
   font-weight: 600;
   color: var(--dark);
+}
+
+/* Long words in the chips (German, Dutch) overflow the smallest phones */
+@media (max-width: 360px) {
+  .about__chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about__chip { gap: 8px; hyphens: auto; overflow-wrap: anywhere; padding: 14px 10px; }
+  .about__chip svg { flex-shrink: 0; }
 }
 
 .about__img-wrap {
