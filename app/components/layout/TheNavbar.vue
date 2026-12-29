@@ -333,8 +333,9 @@ onMounted(() => {
 
 <style>
 
-.navbar--solid .lang__trigger,
-.navbar__dropdown .lang__trigger{
+/* The nav prefix outweighs LangSwitcher's scoped rule whatever order the CSS loads in */
+nav.navbar--solid .lang__trigger,
+nav .navbar__dropdown .lang__trigger {
   color: var(--dark) ;
   border: 1px solid var(--border) ;
 }
