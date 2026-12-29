@@ -40,10 +40,11 @@ jobs:
             node_modules/.cache/vite
             node_modules/.cache/nitro      # <-- Caché de prerenderizado de Nitro (OG Images)
           # Usamos el SHA del commit para la key, obligando a crear una caché nueva si el build tiene éxito.
-          key: ${{ runner.os }}-nuxt-${{ github.sha }}
+          # El hash del lockfile evita reutilizar imágenes OG y chunks hechos con otras versiones.
+          key: ${{ runner.os }}-nuxt-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
           # El restore-key rescata la caché del último build exitoso.
           restore-keys: |
-            ${{ runner.os }}-nuxt-
+            ${{ runner.os }}-nuxt-${{ hashFiles('package-lock.json') }}-
 
       - name: Cache IPX Images
         uses: actions/cache@v4
