@@ -6,7 +6,7 @@ export const ROOM_YT: Record<string, string> = {
   '321':     'DYe3ENQYByI',
   '312':     '8j7usw0EUrM',
   '311':     '3Col-scvX4U',
-  '310':     '8HjhlzkpBsQ',
+  '310':     'eoafsO7RTD8',
   '309':     '8XeBCZOSGoo',
   '308':     'OTIy1W6ObZU',
   '307':     'Js-hwI9xPes',
@@ -14,7 +14,7 @@ export const ROOM_YT: Record<string, string> = {
   '305':     'TNzdAfci64g',
   '304':     'FAqCGQHkaXk',
   '303':     'EIOEBVP6AyI',
-  '302':     'BtKxSd6VvhY',
+  '302':     'SR6_nkeh5So',
   '301':     'Q49iHxPsUNM',
 }
 
