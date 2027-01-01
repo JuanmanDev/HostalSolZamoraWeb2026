@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,Nt as t,Q as n,X as r,Y as i,ft as a,q as o,ut as s}from"#entry";import{_ as c,g as l}from"./BJs1Szcy.js";var u={class:`rooms__amenities`},d=Object.assign(l(n({__name:`RoomAmenityChips`,props:{items:{}},setup(n){return(l,d)=>(s(),o(`div`,u,[(s(!0),o(e,null,a(n.items,e=>(s(),o(`span`,{key:e.label,class:`rooms__chip`},[r(c,{name:e.icon,size:12,color:`var(--green)`},null,8,[`name`]),i(` `+t(e.label),1)]))),128))]))}}),[[`__scopeId`,`data-v-44d33153`]]),{__name:`SectionsRoomAmenityChips`});export{d as t};

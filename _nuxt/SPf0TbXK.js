@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{U as e,X as c,kt as s,pt as r,q as i,ut as a,x as o}from"#entry";import{n,t}from"./BJs1Szcy.js";var l={__name:`default`,setup(l){let u=o(),d=e(()=>!(u.name&&u.name.toString().startsWith(`index`)));return(e,o)=>(a(),i(`div`,null,[c(n,{"solid-from-start":s(d)},null,8,[`solid-from-start`]),r(e.$slots,`default`),c(t)]))}};export{l as default};

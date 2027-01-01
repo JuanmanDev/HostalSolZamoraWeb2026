@@ -1,0 +1,1 @@
+import{c as e}from"#entry";function t(){return(t,n={})=>{e(t,{path:window.location.pathname,...n})}}export{t};
